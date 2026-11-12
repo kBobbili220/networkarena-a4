@@ -1,0 +1,1068 @@
+[
+  {
+    "case": "baseline-as7",
+    "seat": 7,
+    "peers": [],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 271.59999999999997,
+        "Video": 877.4400000000004,
+        "Web": 357.28000000000003
+      },
+      "companies": {
+        "Amazon": 52.89708596762088,
+        "Jane Street": 200.0,
+        "Netflix": 156.12333443143754,
+        "Zoom": 425.26762214530686
+      },
+      "q": {
+        "Amazon": 0.718421052631579,
+        "Jane Street": 0.0,
+        "Netflix": 0.7276752767527676,
+        "Zoom": 0.256783587028458
+      },
+      "value": 2340.6080425443656,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 7.76,
+        "Video": 877.4400000000004,
+        "Web": 357.28000000000003
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1498.1599999999999,
+      "tier1_fee": 2247.24,
+      "utility": 93.36804254436584,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/baseline-as7/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/baseline-as7/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/baseline-as7/switches.log"
+    ]
+  },
+  {
+    "case": "baseline-as31",
+    "seat": 31,
+    "peers": [],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 31,
+      "homes": {
+        "Calls": 252.0,
+        "Video": 868.0799999999999,
+        "Web": 349.8399999999999
+      },
+      "companies": {
+        "Amazon": 53.09507805999563,
+        "Jane Street": 200.0,
+        "Netflix": 152.53204624924638,
+        "Zoom": 396.38239213538816
+      },
+      "q": {
+        "Amazon": 0.7209908735332464,
+        "Jane Street": 0.0,
+        "Netflix": 0.7125567322239031,
+        "Zoom": 0.2498265093684941
+      },
+      "value": 2271.9295164446303,
+      "offered_mb": {
+        "Calls": 29.739999999999995,
+        "Video": 1258.6459999999993,
+        "Web": 512.3054999999991
+      },
+      "on_time_mb": {
+        "Calls": 7.199999999999999,
+        "Video": 868.0799999999999,
+        "Web": 349.8399999999999
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1493.44,
+      "tier1_fee": 2240.16,
+      "utility": 31.769516444630426,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/baseline-as31/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "31",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/baseline-as31/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/baseline-as31/switches.log"
+    ]
+  },
+  {
+    "case": "w1-pending",
+    "seat": 7,
+    "peers": [
+      3,
+      5,
+      10
+    ],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 537.6,
+        "Video": 1020.96,
+        "Web": 414.1600000000002
+      },
+      "companies": {
+        "Amazon": 56.14456062854393,
+        "Jane Street": 800.0,
+        "Netflix": 172.91355989656893,
+        "Zoom": 643.182915409834
+      },
+      "q": {
+        "Amazon": 0.8302631578947368,
+        "Jane Street": 0.07023411371237456,
+        "Netflix": 0.8590405904059041,
+        "Zoom": 0.5029781601588352
+      },
+      "value": 3644.961035934947,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 15.36,
+        "Video": 1020.96,
+        "Web": 414.1600000000002
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1443.36,
+      "tier1_fee": 2165.04,
+      "utility": 1479.9210359349472,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pending/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pending/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pending/switches.log"
+    ]
+  },
+  {
+    "case": "w1-complete-sector",
+    "seat": 7,
+    "peers": [
+      3,
+      5,
+      6,
+      8,
+      10
+    ],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 1075.2,
+        "Video": 1104.8,
+        "Web": 443.76000000000084
+      },
+      "companies": {
+        "Amazon": 64.00550019110487,
+        "Jane Street": 800.0,
+        "Netflix": 187.4457250587361,
+        "Zoom": 903.4994406455825
+      },
+      "q": {
+        "Amazon": 0.9960526315789474,
+        "Jane Street": 0.07023411371237456,
+        "Netflix": 0.9981549815498155,
+        "Zoom": 0.9927200529450695
+      },
+      "value": 4578.7106658954235,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 30.720000000000006,
+        "Video": 1104.8,
+        "Web": 443.76000000000084
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1268.4,
+      "tier1_fee": 1902.6000000000001,
+      "utility": 2676.110665895423,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-complete-sector/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-complete-sector/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-complete-sector/switches.log"
+    ]
+  },
+  {
+    "case": "w2-pending",
+    "seat": 7,
+    "peers": [
+      3,
+      5,
+      6,
+      12
+    ],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 798.0,
+        "Video": 1068.4,
+        "Web": 434.0800000000005
+      },
+      "companies": {
+        "Amazon": 61.06120084935197,
+        "Jane Street": 800.0,
+        "Netflix": 181.91211276542455,
+        "Zoom": 798.2028904789124
+      },
+      "q": {
+        "Amazon": 0.925,
+        "Jane Street": 0.07316053511705685,
+        "Netflix": 0.9298892988929889,
+        "Zoom": 0.7544672402382528
+      },
+      "value": 4141.65620409369,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 22.800000000000004,
+        "Video": 1068.4,
+        "Web": 434.0800000000005
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1375.2799999999997,
+      "tier1_fee": 2062.9199999999996,
+      "utility": 2078.73620409369,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w2-pending/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w2-pending/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w2-pending/switches.log"
+    ]
+  },
+  {
+    "case": "w2-complete-sector",
+    "seat": 7,
+    "peers": [
+      3,
+      5,
+      6,
+      8,
+      12
+    ],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 1075.2,
+        "Video": 1101.9199999999992,
+        "Web": 443.5200000000007
+      },
+      "companies": {
+        "Amazon": 63.05753496016121,
+        "Jane Street": 800.0,
+        "Netflix": 186.68221250523374,
+        "Zoom": 903.4994406455825
+      },
+      "q": {
+        "Amazon": 0.9960526315789474,
+        "Jane Street": 0.07316053511705685,
+        "Netflix": 0.9981549815498155,
+        "Zoom": 0.9927200529450695
+      },
+      "value": 4573.879188110977,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 30.720000000000006,
+        "Video": 1101.9199999999992,
+        "Web": 443.5200000000007
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1269.36,
+      "tier1_fee": 1904.04,
+      "utility": 2669.8391881109774,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w2-complete-sector/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w2-complete-sector/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w2-complete-sector/switches.log"
+    ]
+  },
+  {
+    "case": "w3-pending",
+    "seat": 31,
+    "peers": [
+      3,
+      4,
+      29,
+      30
+    ],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 31,
+      "homes": {
+        "Calls": 772.8,
+        "Video": 1054.08,
+        "Web": 423.6800000000004
+      },
+      "companies": {
+        "Amazon": 62.416149215649085,
+        "Jane Street": 800.0,
+        "Netflix": 183.69633673299367,
+        "Zoom": 802.544068420369
+      },
+      "q": {
+        "Amazon": 0.9361147327249022,
+        "Jane Street": 0.07203344409904604,
+        "Netflix": 0.9375945537065052,
+        "Zoom": 0.7605829285218598
+      },
+      "value": 4099.216554369012,
+      "offered_mb": {
+        "Calls": 29.739999999999995,
+        "Video": 1258.6459999999993,
+        "Web": 512.3054999999991
+      },
+      "on_time_mb": {
+        "Calls": 22.08,
+        "Video": 1054.08,
+        "Web": 423.6800000000004
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1368.8,
+      "tier1_fee": 2053.2,
+      "utility": 2046.0165543690118,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w3-pending/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "31",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w3-pending/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w3-pending/switches.log"
+    ]
+  },
+  {
+    "case": "w3-complete-sector",
+    "seat": 31,
+    "peers": [
+      3,
+      4,
+      29,
+      30,
+      32
+    ],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 31,
+      "homes": {
+        "Calls": 1033.1999999999998,
+        "Video": 1085.0400000000002,
+        "Web": 433.5200000000004
+      },
+      "companies": {
+        "Amazon": 65.39818271634107,
+        "Jane Street": 800.0,
+        "Netflix": 189.41545588624626,
+        "Zoom": 906.5677605263074
+      },
+      "q": {
+        "Amazon": 0.9986962190352021,
+        "Jane Street": 0.07203344409904604,
+        "Netflix": 0.9988653555219364,
+        "Zoom": 0.9909784871616932
+      },
+      "value": 4513.1413991288955,
+      "offered_mb": {
+        "Calls": 29.739999999999995,
+        "Video": 1258.6459999999993,
+        "Web": 512.3054999999991
+      },
+      "on_time_mb": {
+        "Calls": 29.519999999999996,
+        "Video": 1085.0400000000002,
+        "Web": 433.5200000000004
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1264.32,
+      "tier1_fee": 1896.48,
+      "utility": 2616.6613991288955,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w3-complete-sector/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "31",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w3-complete-sector/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w3-complete-sector/switches.log"
+    ]
+  },
+  {
+    "case": "w3-balanced",
+    "seat": 31,
+    "peers": [
+      3,
+      4,
+      28,
+      29,
+      30,
+      32
+    ],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 31,
+      "homes": {
+        "Calls": 1033.1999999999998,
+        "Video": 1101.44,
+        "Web": 441.04000000000025
+      },
+      "companies": {
+        "Amazon": 65.59128026838373,
+        "Jane Street": 800.0,
+        "Netflix": 189.59983231895785,
+        "Zoom": 906.5677605263074
+      },
+      "q": {
+        "Amazon": 0.9986962190352021,
+        "Jane Street": 0.10204737914031521,
+        "Netflix": 0.9988653555219364,
+        "Zoom": 0.9909784871616932
+      },
+      "value": 4537.43887311365,
+      "offered_mb": {
+        "Calls": 29.739999999999995,
+        "Video": 1258.6459999999993,
+        "Web": 512.3054999999991
+      },
+      "on_time_mb": {
+        "Calls": 29.519999999999996,
+        "Video": 1101.44,
+        "Web": 441.04000000000025
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1203.44,
+      "tier1_fee": 1805.16,
+      "utility": 2732.2788731136498,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w3-balanced/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "31",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w3-balanced/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w3-balanced/switches.log"
+    ]
+  },
+  {
+    "case": "w4-pending",
+    "seat": 7,
+    "peers": [
+      3,
+      5,
+      8
+    ],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 814.8000000000001,
+        "Video": 1043.9199999999996,
+        "Web": 417.76000000000005
+      },
+      "companies": {
+        "Amazon": 60.64507141192823,
+        "Jane Street": 800.0,
+        "Netflix": 185.27828678656832,
+        "Zoom": 789.3312846953069
+      },
+      "q": {
+        "Amazon": 0.9210526315789473,
+        "Jane Street": 0.03511705685618728,
+        "Netflix": 0.9494464944649447,
+        "Zoom": 0.7412309728656519
+      },
+      "value": 4111.7346428938035,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 23.28,
+        "Video": 1043.9199999999996,
+        "Web": 417.76000000000005
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1418.3999999999999,
+      "tier1_fee": 2127.6,
+      "utility": 1984.1346428938036,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w4-pending/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w4-pending/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w4-pending/switches.log"
+    ]
+  },
+  {
+    "case": "w4-complete-sector",
+    "seat": 7,
+    "peers": [
+      3,
+      5,
+      6,
+      8
+    ],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 1075.2,
+        "Video": 1086.0799999999992,
+        "Web": 436.1600000000005
+      },
+      "companies": {
+        "Amazon": 63.83411008566495,
+        "Jane Street": 800.0,
+        "Netflix": 187.56061068139306,
+        "Zoom": 903.4994406455825
+      },
+      "q": {
+        "Amazon": 0.9960526315789474,
+        "Jane Street": 0.03511705685618728,
+        "Netflix": 0.9981549815498155,
+        "Zoom": 0.9927200529450695
+      },
+      "value": 4552.33416141264,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 30.720000000000006,
+        "Video": 1086.0799999999992,
+        "Web": 436.1600000000005
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1327.12,
+      "tier1_fee": 1990.6799999999998,
+      "utility": 2561.6541614126404,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w4-complete-sector/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w4-complete-sector/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w4-complete-sector/switches.log"
+    ]
+  },
+  {
+    "case": "w4-balanced",
+    "seat": 7,
+    "peers": [
+      3,
+      5,
+      6,
+      8,
+      10
+    ],
+    "pass_failure": false,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 1075.2,
+        "Video": 1104.8,
+        "Web": 443.76000000000084
+      },
+      "companies": {
+        "Amazon": 64.00550019110487,
+        "Jane Street": 800.0,
+        "Netflix": 187.4457250587361,
+        "Zoom": 903.4994406455825
+      },
+      "q": {
+        "Amazon": 0.9960526315789474,
+        "Jane Street": 0.07023411371237456,
+        "Netflix": 0.9981549815498155,
+        "Zoom": 0.9927200529450695
+      },
+      "value": 4578.7106658954235,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 30.720000000000006,
+        "Video": 1104.8,
+        "Web": 443.76000000000084
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1268.4,
+      "tier1_fee": 1902.6000000000001,
+      "utility": 2676.110665895423,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w4-balanced/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w4-balanced/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w4-balanced/switches.log"
+    ]
+  },
+  {
+    "case": "w1-pass-starter-control",
+    "seat": 7,
+    "peers": [
+      3,
+      5,
+      6,
+      8,
+      10
+    ],
+    "pass_failure": true,
+    "backup": false,
+    "working_seller": false,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 912.8000000000001,
+        "Video": 1047.1199999999997,
+        "Web": 421.68000000000035
+      },
+      "companies": {
+        "Amazon": 60.994964034955444,
+        "Jane Street": 800.0,
+        "Netflix": 178.36014227877268,
+        "Zoom": 857.5886537779945
+      },
+      "q": {
+        "Amazon": 0.9315789473684211,
+        "Jane Street": 0.05267558528428093,
+        "Netflix": 0.9350553505535055,
+        "Zoom": 0.8471211118464593
+      },
+      "value": 4278.543760091723,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 26.08,
+        "Video": 1047.1199999999997,
+        "Web": 421.68000000000035
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1357.28,
+      "tier1_fee": 2035.92,
+      "utility": 2242.623760091723,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-starter-control/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-starter-control/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-starter-control/switches.log",
+      "--failures",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-starter-control/failures.toml"
+    ]
+  },
+  {
+    "case": "w1-pass-starter-backup",
+    "seat": 7,
+    "peers": [
+      3,
+      5,
+      6,
+      8,
+      10
+    ],
+    "pass_failure": true,
+    "backup": true,
+    "working_seller": false,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 912.8000000000001,
+        "Video": 1049.2000000000003,
+        "Web": 422.5600000000003
+      },
+      "companies": {
+        "Amazon": 59.9396233156095,
+        "Jane Street": 800.0,
+        "Netflix": 178.790852436933,
+        "Zoom": 857.5886537779945
+      },
+      "q": {
+        "Amazon": 0.9105263157894737,
+        "Jane Street": 0.05267558528428093,
+        "Netflix": 0.925830258302583,
+        "Zoom": 0.8471211118464593
+      },
+      "value": 4280.879129530538,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 26.08,
+        "Video": 1049.2000000000003,
+        "Web": 422.5600000000003
+      },
+      "paid_by": {},
+      "paid_to": {
+        "5": 11.128
+      },
+      "failed": {},
+      "tier1_mb": 1357.04,
+      "tier1_fee": 2035.56,
+      "utility": 2234.1911295305385,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-starter-backup/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-starter-backup/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-starter-backup/switches.log",
+      "--failures",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-starter-backup/failures.toml"
+    ]
+  },
+  {
+    "case": "w1-pass-working-control",
+    "seat": 7,
+    "peers": [
+      3,
+      5,
+      6,
+      8,
+      10
+    ],
+    "pass_failure": true,
+    "backup": false,
+    "working_seller": true,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 940.8000000000001,
+        "Video": 1062.4799999999996,
+        "Web": 426.64000000000044
+      },
+      "companies": {
+        "Amazon": 59.01976514801469,
+        "Jane Street": 800.0,
+        "Netflix": 174.90493439192872,
+        "Zoom": 860.5394134007313
+      },
+      "q": {
+        "Amazon": 0.9315789473684211,
+        "Jane Street": 0.05267558528428093,
+        "Netflix": 0.9306273062730628,
+        "Zoom": 0.8682991396426207
+      },
+      "value": 4324.384112940675,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 26.880000000000003,
+        "Video": 1062.4799999999996,
+        "Web": 426.64000000000044
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1352.96,
+      "tier1_fee": 2029.44,
+      "utility": 2294.9441129406746,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-working-control/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-working-control/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-working-control/switches.log",
+      "--failures",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-working-control/failures.toml"
+    ]
+  },
+  {
+    "case": "w1-pass-working-backup",
+    "seat": 7,
+    "peers": [
+      3,
+      5,
+      6,
+      8,
+      10
+    ],
+    "pass_failure": true,
+    "backup": true,
+    "working_seller": true,
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 1044.4,
+        "Video": 1099.8399999999997,
+        "Web": 440.8000000000008
+      },
+      "companies": {
+        "Amazon": 59.20854166561244,
+        "Jane Street": 800.0,
+        "Netflix": 175.80534166152552,
+        "Zoom": 913.9713331427834
+      },
+      "q": {
+        "Amazon": 0.9381578947368421,
+        "Jane Street": 0.061454849498327746,
+        "Netflix": 0.9416974169741698,
+        "Zoom": 0.9609530112508272
+      },
+      "value": 4534.025216469921,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 29.84,
+        "Video": 1099.8399999999997,
+        "Web": 440.8000000000008
+      },
+      "paid_by": {},
+      "paid_to": {
+        "5": 11.128
+      },
+      "failed": {},
+      "tier1_mb": 1282.56,
+      "tier1_fee": 1923.84,
+      "utility": 2599.0572164699215,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-working-backup/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/programs/6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-working-backup/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-working-backup/switches.log",
+      "--failures",
+      "/root/cs356/networkarena-a4/artifacts/a4/round1/w1-pass-working-backup/failures.toml"
+    ]
+  }
+]

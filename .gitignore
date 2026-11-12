@@ -1,0 +1,104 @@
+# Rust build products (root, examples, settlements, and viewer).
+target/
+**/*.rs.bk
+
+# Generated replay viewer and frontend dependencies.
+/viewer/web/pkg/
+node_modules/
+.npm/
+.parcel-cache/
+.vite/
+coverage/
+
+# Python environments, bytecode, and tool caches.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large simulator replays and ordinary runtime output.
+*.simlog
+*.log
+*.profraw
+*.profdata
+*.tmp
+*.temp
+
+# Personal configuration, credentials, and private keys.
+.aws/
+.ssh/
+.codex/
+.agents/
+.config/
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+*.jks
+
+# Editor and operating-system metadata, including macOS archive sidecars.
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+._*
+__MACOSX/
+Thumbs.db
+Desktop.ini
+
+# Experiments generate several GB of disposable worlds, traces, and builds.
+# Keep only the selected release and compact evidence used by our team notes.
+/artifacts/*
+!/artifacts/a4/
+/artifacts/a4/*
+!/artifacts/a4/switch.wasm
+!/artifacts/a4/submission.json
+!/artifacts/a4/submission-before-logging.json
+!/artifacts/a4/programs.json
+!/artifacts/a4/report.md
+
+# Authoritative Round 1 downloads: these are evidence, not generated debug logs.
+!/artifacts/a4/round1-live/
+/artifacts/a4/round1-live/*
+!/artifacts/a4/round1-live/statement-w*-r1.json
+!/artifacts/a4/round1-live/log-w*-r1.log
+
+# Retain aggregate decisions and experiment inputs, not individual run folders.
+!/artifacts/a4/round1/
+/artifacts/a4/round1/*
+!/artifacts/a4/round1/report.md
+!/artifacts/a4/round1/inputs.json
+!/artifacts/a4/round1/results.json
+
+!/artifacts/a4/auction-r2/
+/artifacts/a4/auction-r2/*
+!/artifacts/a4/auction-r2/report.md
+!/artifacts/a4/auction-r2/results.json
+!/artifacts/a4/auction-r2/coverage-sensitivity.json
+!/artifacts/a4/auction-r2/check.py
+!/artifacts/a4/auction-r2/coverage_check.py
+
+!/artifacts/a4/cheap-auction-r2/
+/artifacts/a4/cheap-auction-r2/*
+!/artifacts/a4/cheap-auction-r2/report.md
+!/artifacts/a4/cheap-auction-r2/results.json
+!/artifacts/a4/cheap-auction-r2/backup-capacity.json
+!/artifacts/a4/cheap-auction-r2/crew-benefit.json
+!/artifacts/a4/cheap-auction-r2/check.py
+!/artifacts/a4/cheap-auction-r2/backup_capacity_check.py
+!/artifacts/a4/cheap-auction-r2/crew_check.py
+
+# Compact release verification; full traces and temporary binaries stay local.
+!/artifacts/a4/logging/
+/artifacts/a4/logging/*
+!/artifacts/a4/logging/validation.json

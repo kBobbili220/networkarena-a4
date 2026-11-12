@@ -1,0 +1,21 @@
+{
+  "variant": "reliable",
+  "build": "a4-reliable-log-v2",
+  "sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+  "bytes": 246582,
+  "validation_profile": "focused logging regression",
+  "validation_cases": 4,
+  "logging_validation": "artifacts/a4/logging/validation.json",
+  "previous_release": {
+    "sha256": "9cf41b086d4c47921f83eff83479efa4519640019d5edc79303b7e206eb30b3a",
+    "manifest": "artifacts/a4/submission-before-logging.json",
+    "validation_cases": 28
+  },
+  "exhaustive_matrix": "optional; not run for logging-only release",
+  "website_submission": "pending manual upload and dry run",
+  "rules_sha256": "818cc2558f319dc8a3d158dfb5d0d6d60f2da262f78410f1cbbf2e047703b2cb",
+  "limitations": [
+    "Switch logs cannot observe final utility or company q; use host statements.",
+    "Queue-loss counts exclude data-plane guard drops and upstream losses."
+  ]
+}

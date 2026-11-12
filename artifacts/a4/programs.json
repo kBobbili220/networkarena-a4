@@ -1,0 +1,12 @@
+{
+  "starter": {
+    "path": "artifacts/a4/starter.wasm",
+    "sha256": "341efe252c4b9e7e6d0735741b13e1d8b99aa8959eecadedcd333d1fa471c727",
+    "bytes": 98963
+  },
+  "reliable": {
+    "path": "artifacts/a4/reliable.wasm",
+    "sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "bytes": 246582
+  }
+}

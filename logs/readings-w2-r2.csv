@@ -1,0 +1,83 @@
+from,from_team,to,to_team,epoch,start_s,end_s,class,class_name,bytes,on_time,late,lost,returned,returned_on_time
+3,spatulameow,7,Stray Lanterns,0,0.0,5.0,1,Web,510000,510000,0,0,0,0
+3,spatulameow,7,Stray Lanterns,0,0.0,5.0,2,Video,1320000,1320000,0,0,0,0
+3,spatulameow,7,Stray Lanterns,0,0.0,5.0,4,Trading,30000,30000,0,0,0,0
+3,spatulameow,7,Stray Lanterns,1,5.0,10.0,1,Web,720000,720000,0,0,0,0
+3,spatulameow,7,Stray Lanterns,1,5.0,10.0,2,Video,1610000,1610000,0,0,0,0
+3,spatulameow,7,Stray Lanterns,1,5.0,10.0,4,Trading,20000,20000,0,0,0,0
+4,Stray Otters,7,Stray Lanterns,0,0.0,5.0,1,Web,520000,520000,0,0,0,0
+4,Stray Otters,7,Stray Lanterns,0,0.0,5.0,2,Video,1340000,1340000,0,0,0,0
+4,Stray Otters,7,Stray Lanterns,0,0.0,5.0,4,Trading,30000,30000,0,0,0,0
+4,Stray Otters,7,Stray Lanterns,1,5.0,10.0,1,Web,740000,740000,0,0,0,0
+4,Stray Otters,7,Stray Lanterns,1,5.0,10.0,2,Video,1560000,1560000,0,0,0,0
+4,Stray Otters,7,Stray Lanterns,1,5.0,10.0,4,Trading,30000,30000,0,0,0,0
+5,Toyotathon,7,Stray Lanterns,0,0.0,5.0,1,Web,960000,960000,0,0,0,0
+5,Toyotathon,7,Stray Lanterns,0,0.0,5.0,2,Video,3150000,3150000,0,0,0,0
+5,Toyotathon,7,Stray Lanterns,0,0.0,5.0,3,Calls,440000,440000,0,0,0,0
+5,Toyotathon,7,Stray Lanterns,1,5.0,10.0,1,Web,880000,880000,0,0,0,0
+5,Toyotathon,7,Stray Lanterns,1,5.0,10.0,2,Video,3460000,3460000,0,0,0,0
+5,Toyotathon,7,Stray Lanterns,1,5.0,10.0,3,Calls,470000,470000,0,0,0,0
+6,LAN Lords,7,Stray Lanterns,0,0.0,5.0,1,Web,960000,960000,0,0,0,0
+6,LAN Lords,7,Stray Lanterns,0,0.0,5.0,2,Video,3300000,3300000,0,0,0,0
+6,LAN Lords,7,Stray Lanterns,0,0.0,5.0,3,Calls,450000,450000,0,0,0,0
+6,LAN Lords,7,Stray Lanterns,1,5.0,10.0,1,Web,920000,920000,0,0,0,0
+6,LAN Lords,7,Stray Lanterns,1,5.0,10.0,2,Video,3190000,3190000,0,0,0,0
+6,LAN Lords,7,Stray Lanterns,1,5.0,10.0,3,Calls,440000,440000,0,0,0,0
+7,Stray Lanterns,3,spatulameow,0,0.0,5.0,1,Web,680000,510000,0,170000,0,0
+7,Stray Lanterns,3,spatulameow,0,0.0,5.0,2,Video,1640000,1330000,0,310000,0,0
+7,Stray Lanterns,3,spatulameow,0,0.0,5.0,4,Trading,40000,30000,0,10000,0,0
+7,Stray Lanterns,3,spatulameow,1,5.0,10.0,1,Web,680000,680000,0,0,0,0
+7,Stray Lanterns,3,spatulameow,1,5.0,10.0,2,Video,1620000,1620000,0,0,0,0
+7,Stray Lanterns,3,spatulameow,1,5.0,10.0,4,Trading,30000,30000,0,0,0,0
+7,Stray Lanterns,4,Stray Otters,0,0.0,5.0,1,Web,680000,530000,0,150000,0,0
+7,Stray Lanterns,4,Stray Otters,0,0.0,5.0,2,Video,1640000,1350000,0,290000,0,0
+7,Stray Lanterns,4,Stray Otters,0,0.0,5.0,4,Trading,30000,20000,0,10000,0,0
+7,Stray Lanterns,4,Stray Otters,1,5.0,10.0,1,Web,680000,680000,0,0,0,0
+7,Stray Lanterns,4,Stray Otters,1,5.0,10.0,2,Video,1620000,1620000,0,0,0,0
+7,Stray Lanterns,4,Stray Otters,1,5.0,10.0,4,Trading,40000,40000,0,0,0,0
+7,Stray Lanterns,5,Toyotathon,0,0.0,5.0,1,Web,970000,970000,0,0,0,0
+7,Stray Lanterns,5,Toyotathon,0,0.0,5.0,2,Video,3320000,3320000,0,0,0,0
+7,Stray Lanterns,5,Toyotathon,0,0.0,5.0,3,Calls,480000,480000,0,0,0,0
+7,Stray Lanterns,5,Toyotathon,1,5.0,10.0,1,Web,920000,920000,0,0,0,0
+7,Stray Lanterns,5,Toyotathon,1,5.0,10.0,2,Video,3280000,3280000,0,0,0,0
+7,Stray Lanterns,5,Toyotathon,1,5.0,10.0,3,Calls,470000,470000,0,0,0,0
+7,Stray Lanterns,6,LAN Lords,0,0.0,5.0,1,Web,960000,960000,0,0,0,0
+7,Stray Lanterns,6,LAN Lords,0,0.0,5.0,2,Video,3310000,3310000,0,0,0,0
+7,Stray Lanterns,6,LAN Lords,0,0.0,5.0,3,Calls,480000,480000,0,0,0,0
+7,Stray Lanterns,6,LAN Lords,1,5.0,10.0,1,Web,920000,920000,0,0,0,0
+7,Stray Lanterns,6,LAN Lords,1,5.0,10.0,2,Video,3290000,3290000,0,0,0,0
+7,Stray Lanterns,6,LAN Lords,1,5.0,10.0,3,Calls,460000,460000,0,0,0,0
+7,Stray Lanterns,8,boneless,0,0.0,5.0,1,Web,960000,960000,0,0,0,0
+7,Stray Lanterns,8,boneless,0,0.0,5.0,2,Video,3300000,3300000,0,0,0,0
+7,Stray Lanterns,8,boneless,0,0.0,5.0,3,Calls,460000,460000,0,0,0,0
+7,Stray Lanterns,8,boneless,1,5.0,10.0,1,Web,920000,920000,0,0,0,0
+7,Stray Lanterns,8,boneless,1,5.0,10.0,2,Video,3300000,3300000,0,0,0,0
+7,Stray Lanterns,8,boneless,1,5.0,10.0,3,Calls,470000,470000,0,0,0,0
+7,Stray Lanterns,12,dinnyrob19,0,0.0,5.0,1,Web,680000,680000,0,0,0,0
+7,Stray Lanterns,12,dinnyrob19,0,0.0,5.0,2,Video,1630000,1630000,0,0,0,0
+7,Stray Lanterns,12,dinnyrob19,0,0.0,5.0,4,Trading,30000,30000,0,0,0,0
+7,Stray Lanterns,12,dinnyrob19,1,5.0,10.0,1,Web,650000,650000,0,0,0,0
+7,Stray Lanterns,12,dinnyrob19,1,5.0,10.0,2,Video,1630000,1630000,0,0,0,0
+7,Stray Lanterns,12,dinnyrob19,1,5.0,10.0,4,Trading,40000,40000,0,0,0,0
+7,Stray Lanterns,100,Tier-1,0,0.0,5.0,1,Web,9100000,8960000,0,140000,0,0
+7,Stray Lanterns,100,Tier-1,0,0.0,5.0,2,Video,21090000,20830000,0,260000,0,0
+7,Stray Lanterns,100,Tier-1,1,5.0,10.0,1,Web,8800000,8800000,0,0,0,0
+7,Stray Lanterns,100,Tier-1,1,5.0,10.0,2,Video,21620000,21530000,0,90000,0,0
+8,boneless,7,Stray Lanterns,0,0.0,5.0,1,Web,920000,920000,0,0,0,0
+8,boneless,7,Stray Lanterns,0,0.0,5.0,2,Video,3280000,3280000,0,0,0,0
+8,boneless,7,Stray Lanterns,0,0.0,5.0,3,Calls,440000,440000,0,0,0,0
+8,boneless,7,Stray Lanterns,1,5.0,10.0,1,Web,960000,960000,0,0,0,0
+8,boneless,7,Stray Lanterns,1,5.0,10.0,2,Video,3310000,3310000,0,0,0,0
+8,boneless,7,Stray Lanterns,1,5.0,10.0,3,Calls,460000,460000,0,0,0,0
+12,dinnyrob19,7,Stray Lanterns,0,0.0,5.0,1,Web,660000,660000,0,0,0,0
+12,dinnyrob19,7,Stray Lanterns,0,0.0,5.0,2,Video,1640000,1640000,0,0,0,0
+12,dinnyrob19,7,Stray Lanterns,0,0.0,5.0,4,Trading,40000,40000,0,0,0,0
+12,dinnyrob19,7,Stray Lanterns,1,5.0,10.0,1,Web,710000,710000,0,0,0,0
+12,dinnyrob19,7,Stray Lanterns,1,5.0,10.0,2,Video,1620000,1620000,0,0,0,0
+12,dinnyrob19,7,Stray Lanterns,1,5.0,10.0,4,Trading,30000,30000,0,0,0,0
+100,Tier-1,7,Stray Lanterns,0,0.0,5.0,1,Web,10360000,10360000,0,0,0,0
+100,Tier-1,7,Stray Lanterns,0,0.0,5.0,2,Video,23560000,23560000,0,0,0,0
+100,Tier-1,7,Stray Lanterns,0,0.0,5.0,4,Trading,400000,0,400000,0,0,0
+100,Tier-1,7,Stray Lanterns,1,5.0,10.0,1,Web,10020000,10020000,0,0,0,0
+100,Tier-1,7,Stray Lanterns,1,5.0,10.0,2,Video,23720000,23720000,0,0,0,0
+100,Tier-1,7,Stray Lanterns,1,5.0,10.0,4,Trading,320000,0,320000,0,0,0

@@ -1,0 +1,63 @@
+0 71 as=7 sw=71 BOOT build=a4-reliable-log-v2 policy=usual buffer_bytes_per_port=12500 own_prefixes=10 fib_prefixes=21 trading_via_tier1=drop
+0 71 as=7 sw=71 CONNECTIVITY regular_external_prefixes=10 backup_prefixes=0 counts_are_routes_not_traffic
+0 71 as=7 sw=71 PORT port=0 kind=internal capacity_bps=100000000
+0 71 as=7 sw=71 PORT port=1 kind=internal capacity_bps=10000000
+0 71 as=7 sw=71 PORT port=2 kind=tier1 peer_as=100 capacity_bps=4000000 calls_queue=bulk_scaled_link
+0 71 as=7 sw=71 PORT port=3 kind=peer peer_as=3 capacity_bps=20000000
+0 71 as=7 sw=71 PORT port=4 kind=peer peer_as=5 capacity_bps=20000000
+0 71 as=7 sw=71 PORT port=5 kind=peer peer_as=8 capacity_bps=20000000
+0 72 as=7 sw=72 BOOT build=a4-reliable-log-v2 policy=usual buffer_bytes_per_port=12500 own_prefixes=10 fib_prefixes=21 trading_via_tier1=drop
+0 72 as=7 sw=72 CONNECTIVITY regular_external_prefixes=10 backup_prefixes=0 counts_are_routes_not_traffic
+0 72 as=7 sw=72 PORT port=0 kind=internal capacity_bps=100000000
+0 72 as=7 sw=72 PORT port=1 kind=internal capacity_bps=10000000
+0 72 as=7 sw=72 PORT port=2 kind=tier1 peer_as=100 capacity_bps=4000000 calls_queue=bulk_scaled_link
+0 72 as=7 sw=72 PORT port=3 kind=peer peer_as=5 capacity_bps=20000000
+0 72 as=7 sw=72 PORT port=4 kind=peer peer_as=8 capacity_bps=20000000
+0 72 as=7 sw=72 PORT port=5 kind=peer peer_as=10 capacity_bps=20000000
+0 72 as=7 sw=72 PORT port=6 kind=peer peer_as=12 capacity_bps=20000000
+0 73 as=7 sw=73 BOOT build=a4-reliable-log-v2 policy=usual buffer_bytes_per_port=12500 own_prefixes=10 fib_prefixes=21 trading_via_tier1=drop
+0 73 as=7 sw=73 CONNECTIVITY regular_external_prefixes=10 backup_prefixes=0 counts_are_routes_not_traffic
+0 73 as=7 sw=73 PORT port=0 kind=internal capacity_bps=100000000
+0 74 as=7 sw=74 BOOT build=a4-reliable-log-v2 policy=usual buffer_bytes_per_port=12500 own_prefixes=10 fib_prefixes=21 trading_via_tier1=drop
+0 74 as=7 sw=74 CONNECTIVITY regular_external_prefixes=10 backup_prefixes=0 counts_are_routes_not_traffic
+0 74 as=7 sw=74 PORT port=0 kind=internal capacity_bps=100000000
+1000 74 as=7 sw=74 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=20 probe_replies=0 no_route_punts=0 other_data_punts=0
+1000 73 as=7 sw=73 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=20 probe_replies=0 no_route_punts=0 other_data_punts=0
+1000 71 as=7 sw=71 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=40 probe_replies=30 no_route_punts=0 other_data_punts=0
+1000 71 as=7 sw=71 QUEUE_LOSS port=2 dropped=6 early_queue_drops=0 by_queue=[0, 6, 0, 0] interval_since_previous_summary
+1000 72 as=7 sw=72 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=40 probe_replies=40 no_route_punts=0 other_data_punts=0
+2000 74 as=7 sw=74 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=40 probe_replies=0 no_route_punts=0 other_data_punts=0
+2000 73 as=7 sw=73 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=40 probe_replies=0 no_route_punts=0 other_data_punts=0
+2000 71 as=7 sw=71 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=80 probe_replies=60 no_route_punts=0 other_data_punts=0
+2000 72 as=7 sw=72 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=80 probe_replies=80 no_route_punts=0 other_data_punts=0
+3000 74 as=7 sw=74 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=60 probe_replies=0 no_route_punts=0 other_data_punts=0
+3000 73 as=7 sw=73 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=60 probe_replies=0 no_route_punts=0 other_data_punts=0
+3000 71 as=7 sw=71 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=120 probe_replies=90 no_route_punts=0 other_data_punts=0
+3000 72 as=7 sw=72 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=120 probe_replies=120 no_route_punts=0 other_data_punts=0
+4000 74 as=7 sw=74 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=80 probe_replies=0 no_route_punts=0 other_data_punts=0
+4000 73 as=7 sw=73 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=80 probe_replies=0 no_route_punts=0 other_data_punts=0
+4001 71 as=7 sw=71 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=160 probe_replies=120 no_route_punts=0 other_data_punts=0
+4001 72 as=7 sw=72 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=160 probe_replies=160 no_route_punts=0 other_data_punts=0
+5001 74 as=7 sw=74 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=100 probe_replies=0 no_route_punts=0 other_data_punts=0
+5001 73 as=7 sw=73 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=100 probe_replies=0 no_route_punts=0 other_data_punts=0
+5001 71 as=7 sw=71 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=200 probe_replies=150 no_route_punts=0 other_data_punts=0
+5001 72 as=7 sw=72 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=200 probe_replies=200 no_route_punts=0 other_data_punts=0
+6001 74 as=7 sw=74 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=120 probe_replies=0 no_route_punts=0 other_data_punts=0
+6001 73 as=7 sw=73 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=120 probe_replies=0 no_route_punts=0 other_data_punts=0
+6001 71 as=7 sw=71 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=240 probe_replies=180 no_route_punts=0 other_data_punts=0
+6001 71 as=7 sw=71 QUEUE_LOSS port=2 dropped=1 early_queue_drops=0 by_queue=[0, 1, 0, 0] interval_since_previous_summary
+6001 72 as=7 sw=72 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=240 probe_replies=240 no_route_punts=0 other_data_punts=0
+7001 74 as=7 sw=74 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=140 probe_replies=0 no_route_punts=0 other_data_punts=0
+7001 73 as=7 sw=73 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=140 probe_replies=0 no_route_punts=0 other_data_punts=0
+7001 71 as=7 sw=71 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=280 probe_replies=210 no_route_punts=0 other_data_punts=0
+7001 71 as=7 sw=71 QUEUE_LOSS port=2 dropped=1 early_queue_drops=0 by_queue=[0, 1, 0, 0] interval_since_previous_summary
+7002 72 as=7 sw=72 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=280 probe_replies=280 no_route_punts=0 other_data_punts=0
+8001 74 as=7 sw=74 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=160 probe_replies=0 no_route_punts=0 other_data_punts=0
+8001 73 as=7 sw=73 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=160 probe_replies=0 no_route_punts=0 other_data_punts=0
+8002 71 as=7 sw=71 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=320 probe_replies=240 no_route_punts=0 other_data_punts=0
+8002 72 as=7 sw=72 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=320 probe_replies=320 no_route_punts=0 other_data_punts=0
+9002 74 as=7 sw=74 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=180 probe_replies=0 no_route_punts=0 other_data_punts=0
+9002 73 as=7 sw=73 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=180 probe_replies=0 no_route_punts=0 other_data_punts=0
+9002 71 as=7 sw=71 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=360 probe_replies=270 no_route_punts=0 other_data_punts=0
+9002 71 as=7 sw=71 QUEUE_LOSS port=2 dropped=1 early_queue_drops=0 by_queue=[0, 1, 0, 0] interval_since_previous_summary
+9002 72 as=7 sw=72 HEALTH known_down_endpoints=0 fib_prefixes=21 hello_packets_seen=360 probe_replies=360 no_route_punts=0 other_data_punts=0

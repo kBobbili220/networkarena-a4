@@ -1,0 +1,137 @@
+{
+  "worlds": {
+    "1": {
+      "sector": 1,
+      "slot": 2,
+      "seat": 7,
+      "pending": [
+        3,
+        5,
+        10
+      ],
+      "sector_peers": [
+        5,
+        6,
+        8
+      ],
+      "names": {
+        "3": "123455 (map says 12345; confirm identity)",
+        "5": "JalebiStreet",
+        "6": "Bmobile",
+        "8": "network",
+        "10": "LAN Lords"
+      },
+      "backup_candidates": [
+        5,
+        6
+      ]
+    },
+    "2": {
+      "sector": 1,
+      "slot": 2,
+      "seat": 7,
+      "pending": [
+        3,
+        5,
+        6,
+        12
+      ],
+      "sector_peers": [
+        5,
+        6,
+        8
+      ],
+      "names": {
+        "3": "spatulameow",
+        "5": "Toyotathon",
+        "6": "LAN Lords",
+        "8": "boneless",
+        "12": "dinnyrob19"
+      },
+      "backup_candidates": [
+        5,
+        6
+      ]
+    },
+    "3": {
+      "sector": 7,
+      "slot": 2,
+      "seat": 31,
+      "pending": [
+        3,
+        4,
+        29,
+        30
+      ],
+      "sector_peers": [
+        29,
+        30,
+        32
+      ],
+      "balance": 28,
+      "names": {
+        "3": "123455",
+        "4": "bevo_baddies",
+        "28": "boneless",
+        "29": "Jumbo Comets",
+        "30": "Rapid Otters",
+        "32": "team 21"
+      },
+      "backup_candidates": [
+        29,
+        30
+      ]
+    },
+    "4": {
+      "sector": 1,
+      "slot": 2,
+      "seat": 7,
+      "pending": [
+        3,
+        5,
+        8
+      ],
+      "sector_peers": [
+        5,
+        6,
+        8
+      ],
+      "balance": 10,
+      "names": {
+        "3": "spatulameow",
+        "5": "Lucky Herons",
+        "6": "quiet routers",
+        "8": "bevo_baddies",
+        "10": "bmobile"
+      },
+      "backup_candidates": [
+        5,
+        6
+      ]
+    }
+  },
+  "source": "User-pasted offers/auction snapshot and AGENTS.md ROUND 1",
+  "assumptions": [
+    "AS IDs inferred as 4*sector+slot+1 using kit numbering; verify in website.",
+    "World 1 map name 12345 is provisionally matched to offer 123455.",
+    "Full ring, seed 100, nominal load, kit mb_scale=0.1; NOT actual hidden Round 1 traffic.",
+    "Other ASes use the kit starter except the explicitly modeled working backup seller.",
+    "All listed offers modeled as standard zero-payment peering; no live offers were signed.",
+    "Backup fee=5, price=0.1/Mb, cap=100 are illustrative test terms, not an approved offer."
+  ],
+  "auction_snapshot": {
+    "microwave_min_cr": {
+      "1": 34,
+      "2": 28,
+      "3": 28,
+      "4": 28
+    },
+    "ordinary_min_cr": 101,
+    "second_cable_min_cr": 10,
+    "repair_min_cr": 9,
+    "private_min_cr": 3,
+    "buffer_min_cr": 5,
+    "memory_min_cr": 3
+  },
+  "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678"
+}

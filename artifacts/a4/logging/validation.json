@@ -1,0 +1,22 @@
+{
+  "validation_profile": "focused logging regression",
+  "previous_sha256": "9cf41b086d4c47921f83eff83479efa4519640019d5edc79303b7e206eb30b3a",
+  "sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+  "validation_cases": 4,
+  "checks": {
+    "normal": {
+      "statements_identical": true,
+      "utility": -36.98773141307856,
+      "log_bytes": 8617,
+      "all_four_switches_logged": true,
+      "audit": "artifacts/a4/logging/normal-audit.json"
+    },
+    "landslide": {
+      "statements_identical": true,
+      "utility": -206.72684462603547,
+      "log_bytes": 17857,
+      "all_four_switches_logged": true,
+      "audit": "artifacts/a4/logging/landslide-audit.json"
+    }
+  }
+}

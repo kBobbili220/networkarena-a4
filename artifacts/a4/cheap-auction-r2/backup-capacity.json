@@ -1,0 +1,202 @@
+[
+  {
+    "cable": false,
+    "seller": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 1072.4,
+        "Video": 1104.48,
+        "Web": 442.7200000000009
+      },
+      "companies": {
+        "Amazon": 64.64902783285007,
+        "Jane Street": 800.0,
+        "Netflix": 190.5169763907069,
+        "Zoom": 930.7186326765425
+      },
+      "q": {
+        "Amazon": 0.9960526315789474,
+        "Jane Street": 0.07023411371237456,
+        "Netflix": 0.9981549815498155,
+        "Zoom": 0.9927200529450695
+      },
+      "value": 4605.484636900101,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 30.64,
+        "Video": 1104.48,
+        "Web": 442.7200000000009
+      },
+      "paid_by": {
+        "5": 12.22
+      },
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1268.4,
+      "tier1_fee": 1902.6000000000001,
+      "utility": 2715.1046369001006,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "buyer": {
+      "as_id": 5,
+      "homes": {
+        "Calls": 518.0,
+        "Video": 949.1199999999999,
+        "Web": 380.08
+      },
+      "companies": {
+        "Amazon": 47.368867281985644,
+        "Jane Street": 0.0,
+        "Netflix": 146.80053221364813,
+        "Zoom": 237.6995655911708
+      },
+      "q": {
+        "Amazon": 0.8526048284625158,
+        "Jane Street": 0.0,
+        "Netflix": 0.8761832639151836,
+        "Zoom": 0.5016857720836143
+      },
+      "value": 2279.0689650868044,
+      "offered_mb": {
+        "Calls": 29.680000000000003,
+        "Video": 1258.0729999999992,
+        "Web": 511.1754999999993
+      },
+      "on_time_mb": {
+        "Calls": 14.799999999999999,
+        "Video": 949.1199999999999,
+        "Web": 380.08
+      },
+      "paid_by": {},
+      "paid_to": {
+        "7": 12.22
+      },
+      "failed": {},
+      "tier1_mb": 1495.3600000000001,
+      "tier1_fee": 2243.04,
+      "utility": 23.80896508680462,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/cheap-auction-r2/sell-backup-base/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/switch.wasm",
+      "--as",
+      "7",
+      "--failures",
+      "/root/cs356/networkarena-a4/artifacts/a4/cheap-auction-r2/sell-backup-base/failures.toml",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/cheap-auction-r2/sell-backup-base/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/cheap-auction-r2/sell-backup-base/switches.log"
+    ]
+  },
+  {
+    "cable": true,
+    "seller": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 1072.4,
+        "Video": 1104.48,
+        "Web": 442.7200000000009
+      },
+      "companies": {
+        "Amazon": 64.64902783285007,
+        "Jane Street": 800.0,
+        "Netflix": 190.5169763907069,
+        "Zoom": 930.7186326765425
+      },
+      "q": {
+        "Amazon": 0.9960526315789474,
+        "Jane Street": 0.07023411371237456,
+        "Netflix": 0.9981549815498155,
+        "Zoom": 0.9927200529450695
+      },
+      "value": 4605.484636900101,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 30.64,
+        "Video": 1104.48,
+        "Web": 442.7200000000009
+      },
+      "paid_by": {
+        "5": 12.22
+      },
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1268.4,
+      "tier1_fee": 1902.6000000000001,
+      "utility": 2715.1046369001006,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "buyer": {
+      "as_id": 5,
+      "homes": {
+        "Calls": 518.0,
+        "Video": 949.1199999999999,
+        "Web": 380.08
+      },
+      "companies": {
+        "Amazon": 47.368867281985644,
+        "Jane Street": 0.0,
+        "Netflix": 146.80053221364813,
+        "Zoom": 237.6995655911708
+      },
+      "q": {
+        "Amazon": 0.8526048284625158,
+        "Jane Street": 0.0,
+        "Netflix": 0.8761832639151836,
+        "Zoom": 0.5016857720836143
+      },
+      "value": 2279.0689650868044,
+      "offered_mb": {
+        "Calls": 29.680000000000003,
+        "Video": 1258.0729999999992,
+        "Web": 511.1754999999993
+      },
+      "on_time_mb": {
+        "Calls": 14.799999999999999,
+        "Video": 949.1199999999999,
+        "Web": 380.08
+      },
+      "paid_by": {},
+      "paid_to": {
+        "7": 12.22
+      },
+      "failed": {},
+      "tier1_mb": 1495.3600000000001,
+      "tier1_fee": 2243.04,
+      "utility": 23.80896508680462,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/cheap-auction-r2/sell-backup-cable/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/switch.wasm",
+      "--as",
+      "7",
+      "--failures",
+      "/root/cs356/networkarena-a4/artifacts/a4/cheap-auction-r2/sell-backup-cable/failures.toml",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/cheap-auction-r2/sell-backup-cable/statement.json",
+      "--team-log",
+      "/root/cs356/networkarena-a4/artifacts/a4/cheap-auction-r2/sell-backup-cable/switches.log"
+    ]
+  }
+]

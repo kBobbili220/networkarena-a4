@@ -1,0 +1,134 @@
+[
+  {
+    "world": 1,
+    "microwave": 8,
+    "seat": 7,
+    "far_partners": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "statement": {
+      "as_id": 7,
+      "homes": {
+        "Calls": 1075.2,
+        "Video": 1146.3199999999993,
+        "Web": 464.0000000000004
+      },
+      "companies": {
+        "Amazon": 64.10687788970456,
+        "Jane Street": 800.0,
+        "Netflix": 188.32634389567576,
+        "Zoom": 903.4994406455825
+      },
+      "q": {
+        "Amazon": 0.9960526315789474,
+        "Jane Street": 0.3716555183946488,
+        "Netflix": 0.9981549815498155,
+        "Zoom": 0.9927200529450695
+      },
+      "value": 4641.452662430963,
+      "offered_mb": {
+        "Calls": 30.64,
+        "Video": 1251.3529999999992,
+        "Web": 511.65550000000053
+      },
+      "on_time_mb": {
+        "Calls": 30.720000000000006,
+        "Video": 1146.3199999999993,
+        "Web": 464.0000000000004
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1057.52,
+      "tier1_fee": 1586.28,
+      "utility": 3055.172662430963,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/auction-r2/w1-microwave-eight-partners/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/switch.wasm",
+      "--as",
+      "7",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/auction-r2/w1-microwave-eight-partners/statement.json"
+    ]
+  },
+  {
+    "world": 3,
+    "microwave": 8,
+    "seat": 31,
+    "far_partners": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "statement": {
+      "as_id": 31,
+      "homes": {
+        "Calls": 772.8,
+        "Video": 1128.799999999999,
+        "Web": 456.6400000000003
+      },
+      "companies": {
+        "Amazon": 62.64061982552829,
+        "Jane Street": 800.0,
+        "Netflix": 183.68054812456873,
+        "Zoom": 802.544068420369
+      },
+      "q": {
+        "Amazon": 0.9387222946544981,
+        "Jane Street": 0.3871797620323724,
+        "Netflix": 0.9406202723146747,
+        "Zoom": 0.7605829285218598
+      },
+      "value": 4207.105236370466,
+      "offered_mb": {
+        "Calls": 29.739999999999995,
+        "Video": 1258.6459999999993,
+        "Web": 512.3054999999991
+      },
+      "on_time_mb": {
+        "Calls": 22.08,
+        "Video": 1128.799999999999,
+        "Web": 456.6400000000003
+      },
+      "paid_by": {},
+      "paid_to": {},
+      "failed": {},
+      "tier1_mb": 1112.32,
+      "tier1_fee": 1668.48,
+      "utility": 2538.6252363704657,
+      "routes_unsettled": false,
+      "policy_failed": null
+    },
+    "program_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+    "command": [
+      "/root/cs356/networkarena-a4/target/release/competitive_net_sim",
+      "run-a4",
+      "/root/cs356/networkarena-a4/artifacts/a4/auction-r2/w3-microwave-eight-partners/world.toml",
+      "--program",
+      "/root/cs356/networkarena-a4/artifacts/a4/switch.wasm",
+      "--as",
+      "31",
+      "--json",
+      "/root/cs356/networkarena-a4/artifacts/a4/auction-r2/w3-microwave-eight-partners/statement.json"
+    ]
+  }
+]

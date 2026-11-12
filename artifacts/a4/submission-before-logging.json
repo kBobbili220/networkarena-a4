@@ -1,0 +1,103 @@
+{
+  "variant": "reliable",
+  "sha256": "9cf41b086d4c47921f83eff83479efa4519640019d5edc79303b7e206eb30b3a",
+  "bytes": 215929,
+  "validation_profile": "essential safety suite",
+  "exhaustive_matrix": "optional; not completed for this build",
+  "validation_cases": 28,
+  "validation_summary": "artifacts/a4/essential/summary.csv",
+  "mean_nominal_utility_gain": 14.6400000000001,
+  "audits": [
+    {
+      "path": "artifacts/a4/essential/full-access-s100-x1-reliable/audit.json",
+      "sha256": "51fc8244581db312262302f5543ac809fee2ce0657b10db2fc2633d6a45b0268",
+      "world": "full",
+      "scenario": "access"
+    },
+    {
+      "path": "artifacts/a4/essential/full-backup-s100-x1-reliable/audit.json",
+      "sha256": "28c16893f8e2263dab057ad3b28f3c3b8f63a1c3aa8f1f49f594879cc4a5b36d",
+      "world": "full",
+      "scenario": "backup"
+    },
+    {
+      "path": "artifacts/a4/essential/full-border-s100-x1-reliable/audit.json",
+      "sha256": "070a1da01afab8b23a672f6fa84865afd2eb03b1354b7ba492cd3dab5a7ff4d3",
+      "world": "full",
+      "scenario": "border"
+    },
+    {
+      "path": "artifacts/a4/essential/full-crossing-s100-x1-reliable/audit.json",
+      "sha256": "643a94920c340876f847800c5a6e08824dd460b741ebbfcfd75e79190624abf1",
+      "world": "full",
+      "scenario": "crossing"
+    },
+    {
+      "path": "artifacts/a4/essential/full-ixp-s100-x1-reliable/audit.json",
+      "sha256": "ebf12831a6c9c53d5c6c176b3fb95e3d5d44e9d25e48caefbeb79bfa992b351c",
+      "world": "full",
+      "scenario": "ixp"
+    },
+    {
+      "path": "artifacts/a4/essential/full-pass-s100-x1-reliable/audit.json",
+      "sha256": "28c16893f8e2263dab057ad3b28f3c3b8f63a1c3aa8f1f49f594879cc4a5b36d",
+      "world": "full",
+      "scenario": "pass"
+    },
+    {
+      "path": "artifacts/a4/essential/full-sector-s100-x1-reliable/audit.json",
+      "sha256": "d3a5e9f2063e16c81e8dc448d4132e338015a3afdf6481e89f3ae4aef50960d6",
+      "world": "full",
+      "scenario": "sector"
+    },
+    {
+      "path": "artifacts/a4/essential/practice-access-s100-x1-reliable/audit.json",
+      "sha256": "51fc8244581db312262302f5543ac809fee2ce0657b10db2fc2633d6a45b0268",
+      "world": "practice",
+      "scenario": "access"
+    },
+    {
+      "path": "artifacts/a4/essential/practice-backup-s100-x1-reliable/audit.json",
+      "sha256": "28c16893f8e2263dab057ad3b28f3c3b8f63a1c3aa8f1f49f594879cc4a5b36d",
+      "world": "practice",
+      "scenario": "backup"
+    },
+    {
+      "path": "artifacts/a4/essential/practice-border-s100-x1-reliable/audit.json",
+      "sha256": "070a1da01afab8b23a672f6fa84865afd2eb03b1354b7ba492cd3dab5a7ff4d3",
+      "world": "practice",
+      "scenario": "border"
+    },
+    {
+      "path": "artifacts/a4/essential/practice-crossing-s100-x1-reliable/audit.json",
+      "sha256": "643a94920c340876f847800c5a6e08824dd460b741ebbfcfd75e79190624abf1",
+      "world": "practice",
+      "scenario": "crossing"
+    },
+    {
+      "path": "artifacts/a4/essential/practice-ixp-s100-x1-reliable/audit.json",
+      "sha256": "ebf12831a6c9c53d5c6c176b3fb95e3d5d44e9d25e48caefbeb79bfa992b351c",
+      "world": "practice",
+      "scenario": "ixp"
+    },
+    {
+      "path": "artifacts/a4/essential/practice-pass-s100-x1-reliable/audit.json",
+      "sha256": "28c16893f8e2263dab057ad3b28f3c3b8f63a1c3aa8f1f49f594879cc4a5b36d",
+      "world": "practice",
+      "scenario": "pass"
+    },
+    {
+      "path": "artifacts/a4/essential/practice-sector-s100-x1-reliable/audit.json",
+      "sha256": "d3a5e9f2063e16c81e8dc448d4132e338015a3afdf6481e89f3ae4aef50960d6",
+      "world": "practice",
+      "scenario": "sector"
+    }
+  ],
+  "rules_sha256": "818cc2558f319dc8a3d158dfb5d0d6d60f2da262f78410f1cbbf2e047703b2cb",
+  "website_submission": "pending manual upload and website dry run",
+  "limitations": [
+    "Practice comparisons are not official normalized scores.",
+    "Default Tier-1 failover can reduce utility for low-value bulk traffic.",
+    "Hardware bids require the separate handout and manual action."
+  ]
+}
