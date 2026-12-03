@@ -237,10 +237,6 @@ teams can be reversed. Each round we flag agreements whose payments are far from
 traffic they metered, review them, and tell both teams our decision privately with reasons; each may
 appeal once on the course discussion board.
 
-R34. AI is welcome: it may write your programs and help you plan. There is no game API; do not script
-the website, in code or with an agent driving a browser: a person makes every click. Do not share your
-switch programs with other teams, or reach the servers or another team’s AS except through the game.
-
 ## WORLDS 
 World1:Sector0: Slot 0 is AI1,Slot 1 is Team 27,  Slot 2  is 12345,Slot 3 is boneless. Sector 1: Slot 0  is JalebiStreet, Slot 1 is Bmobile, Slot 2  is us, Slot 3 is network. Sector2:Slot 0 is AI2, Slot 1 is LAN lords, Slot 2 is Team 6, Slot 3 is networkarena.
 World2: Sector 0: slot 0 is AI1, slot 1 is PacketLanterns, slot 2 is spatulameow, slot 3 is Stray Otters. Sector 1: slot 0 is toyathon, slot 1 is LAN lords, slot 2 is us, slot 3 is boneless. Sector 2: slot 0 is AI1, slot 1 is net_doesn't_work, slot 2 is network champions, slot 3 is dinnyrob19. 

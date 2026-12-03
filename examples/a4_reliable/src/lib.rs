@@ -1,6 +1,7 @@
 //! A4: priority admission, destination-aware exits, and internal link-state failover.
 mod border;
 mod diagnostics;
+mod filter;
 mod guard;
 mod health;
 mod policy;
@@ -262,6 +263,10 @@ impl SwitchProgram for Reliable {
             guard::fallback(&routes),
             slow_tier1.then_some(bulk_queue),
         );
+        if cfg!(feature = "economic-bulk") {
+            guard::economic_bulk(&mut setup, info.as_id);
+        }
+        filter::setup(&mut setup, &info, input.switch_id);
         let diagnostics =
             diagnostics::Diagnostics::new(info.as_id, input.switch_id, info.switches.len());
         (

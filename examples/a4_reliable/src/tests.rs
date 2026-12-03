@@ -240,3 +240,15 @@ fn replacing_fallback_deletes_the_previous_entry_before_installing() {
         .unwrap();
     assert!(delete < install);
 }
+
+
+#[test]
+fn release_pipeline_fits_eight_stages_without_recirculation() {
+    let (_, setup) = Reliable::init_with(InitInput {
+        switch_id: 11, local_ports: vec![1,2], port_capacity_bps: vec![40_000_000;2],
+        a4: Some(info()), customers: vec![], observe: None, harness: None,
+    });
+    let program=setup.into_wire().program;
+    assert_eq!(program.stages.len(),8);
+    assert!(!program.stages.iter().flat_map(|s| &s.instrs).any(|i| matches!(i,Instr::Recirculate)));
+}

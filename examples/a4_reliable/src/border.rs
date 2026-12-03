@@ -6,7 +6,6 @@ use switch_program_sdk::*;
 
 pub const PROTO: u8 = 90;
 pub const TABLE: u32 = 4;
-const META: u32 = 9;
 const INTERVAL: u64 = 100_000_000;
 const TIMEOUT: u64 = 300_000_000;
 
@@ -189,193 +188,53 @@ pub fn setup(setup: &mut ProgramSetup, entries: Vec<TableEntry>, internal: Vec<u
             },
         );
     }
-    let mut pipeline =
-        text::parse_tiny_program("stage alu=4 mem=1\n load r0, ip_proto\n table t3, r0 -> m0\n")
-            .unwrap();
-    use Instr::*;
-    use wire::{MetaKeyW as M, RegW as R, TableIdW as T};
-    // Packet metadata survives hops, including hops through other teams.
-    // Lookup misses do not clear it, so initialize our scratch flags explicitly.
-    pipeline.stages[0].instrs.splice(
-        0..0,
-        vec![
-            Const {
-                dst: R(7),
-                value: 0,
-            },
-            StoreMeta {
-                key: M(8),
-                src: R(7),
-            },
-            StoreMeta {
-                key: M(9),
-                src: R(7),
-            },
-        ],
-    );
-    pipeline.stages.push(StageProgram {
-        max_alu_ops: 0,
-        max_memory_accesses: 1,
-        instrs: vec![
-            LoadField {
-                dst: R(0),
-                field: wire::PacketFieldW::IngressPort,
-            },
-            TableLookup {
-                table_id: T(5),
-                key_reg: R(0),
-                result_meta: M(8),
-            },
-        ],
-    });
-    pipeline.stages.push(StageProgram {
-        max_alu_ops: 6,
-        max_memory_accesses: 1,
-        instrs: vec![
-            LoadMeta {
-                dst: R(3),
-                key: M(8),
-            },
-            Const {
-                dst: R(4),
-                value: 0,
-            },
-            Eq {
-                dst: R(3),
-                a: R(3),
-                b: R(4),
-            },
-            BranchIf {
-                cond: R(3),
-                target: 12,
-            },
-            LoadField {
-                dst: R(0),
-                field: wire::PacketFieldW::IpProto,
-            },
-            Const {
-                dst: R(1),
-                value: PROTO as u64,
-            },
-            Eq {
-                dst: R(2),
-                a: R(0),
-                b: R(1),
-            },
-            Const {
-                dst: R(1),
-                value: 0,
-            },
-            Eq {
-                dst: R(2),
-                a: R(2),
-                b: R(1),
-            },
-            BranchIf {
-                cond: R(2),
-                target: 12,
-            },
-            LoadField {
-                dst: R(0),
-                field: wire::PacketFieldW::IpSrc,
-            },
-            TableLookup {
-                table_id: T(TABLE),
-                key_reg: R(0),
-                result_meta: M(META),
-            },
-            Noop,
-        ],
-    });
-    pipeline.stages.push(StageProgram {
-        max_alu_ops: 0,
-        max_memory_accesses: 1,
-        instrs: vec![
-            LoadMeta {
-                dst: R(0),
-                key: M(META),
-            },
-            BranchIf {
-                cond: R(0),
-                target: 4,
-            },
-            LoadField {
-                dst: R(1),
-                field: wire::PacketFieldW::IpDst,
-            },
-            TableLookup {
-                table_id: T(super::router::T_ROUTE),
-                key_reg: R(1),
-                result_meta: M(1),
-            },
-            Noop,
-        ],
-    });
-    pipeline.stages.push(StageProgram {
-        max_alu_ops: 0,
-        max_memory_accesses: 1,
-        instrs: vec![
-            LoadField {
-                dst: R(0),
-                field: wire::PacketFieldW::IpDscp,
-            },
-            TableLookup {
-                table_id: T(super::router::T_CLASS),
-                key_reg: R(0),
-                result_meta: M(2),
-            },
-        ],
-    });
-    // Mark only locally originated probes (IDs < 65536), not transit probes.
-    pipeline.stages.push(StageProgram {
-        max_alu_ops: 6,
-        max_memory_accesses: 0,
-        instrs: vec![
-            LoadMeta {
-                dst: R(0),
-                key: M(META),
-            },
-            Const {
-                dst: R(1),
-                value: 0,
-            },
-            Eq {
-                dst: R(2),
-                a: R(0),
-                b: R(1),
-            },
-            BranchIf {
-                cond: R(2),
-                target: 11,
-            },
-            SetQueue {
-                queue: wire::QueueIdW(0),
-            },
-            Const {
-                dst: R(1),
-                value: 65536,
-            },
-            Lt {
-                dst: R(2),
-                a: R(0),
-                b: R(1),
-            },
-            Const {
-                dst: R(1),
-                value: 0,
-            },
-            Eq {
-                dst: R(2),
-                a: R(2),
-                b: R(1),
-            },
-            BranchIf {
-                cond: R(2),
-                target: 11,
-            },
-            MarkTrace,
-            Noop,
-        ],
-    });
+    // Three stages leave room for the two existing guard stages and the
+    // three-stage announcement filter. Multiple lookups have explicit budgets.
+    // All branches below are local instruction indices in their own stage.
+    let pipeline = text::parse_tiny_program(
+        "
+        stage alu=4 mem=2
+            const r7, 0
+            storem m8, r7
+            storem m9, r7
+            load r0, ip_proto
+            table t3, r0 -> m0
+            load r0, ingress_port
+            table t5, r0 -> m8
+        stage alu=8 mem=2
+            loadm r3, m8
+            const r4, 0
+            eq r3, r3, r4
+            bif r3 -> 12
+            load r0, ip_proto
+            const r1, 90
+            eq r2, r0, r1
+            const r1, 0
+            eq r2, r2, r1
+            bif r2 -> 12
+            load r0, ip_src
+            table t4, r0 -> m9
+            loadm r0, m9
+            bif r0 -> 16
+            load r1, ip_dst
+            table t1, r1 -> m1
+            noop
+        stage alu=8 mem=1
+            load r0, ip_dscp
+            table t2, r0 -> m2
+            loadm r0, m9
+            const r1, 0
+            eq r2, r0, r1
+            bif r2 -> 13
+            queue 0
+            const r1, 65536
+            lt r2, r0, r1
+            const r1, 0
+            eq r2, r2, r1
+            bif r2 -> 13
+            mark_trace
+            noop
+        ",
+    ).unwrap();
     setup.set_program(pipeline);
 }

@@ -12,6 +12,7 @@ use switch_program_types as wire;
 fn wasm() -> &'static [u8] {
     static BYTES: OnceLock<Vec<u8>> = OnceLock::new();
     BYTES.get_or_init(|| {
+        if let Ok(path) = std::env::var("A4_TEST_WASM") { return std::fs::read(path).unwrap(); }
         let root = env!("CARGO_MANIFEST_DIR");
         assert!(
             std::process::Command::new(env!("CARGO"))
@@ -64,11 +65,16 @@ fn switch(capacity: u64) -> Switch {
         }],
         ..Default::default()
     };
+    switch_info(info, vec![1, 2], vec![capacity, 1_000_000_000])
+}
+
+fn switch_info(info: wire::A4InfoW, ports: Vec<u16>, capacities: Vec<u64>) -> Switch {
+    let port_count = ports.len() + 1;
     let loaded = load_program_observed(
         wasm(),
         11,
-        vec![1, 2],
-        vec![capacity, 1_000_000_000],
+        ports,
+        capacities,
         vec![],
         None,
         None,
@@ -86,7 +92,7 @@ fn switch(capacity: u64) -> Switch {
         loaded.program,
         loaded.state,
         Box::new(loaded.controller),
-        3,
+        port_count,
         12500,
     )
 }
@@ -103,7 +109,7 @@ fn packet(destination: u32, class: u8) -> Packet {
 fn foreign_scratch_metadata_cannot_suppress_our_routing_lookup() {
     let mut sw = switch(40_000_000);
     let mut p = packet(0x0a010101, wire::A4_WEB);
-    for key in [8, 9, 10] {
+    for key in [8, 9, 10, 16, 17, 18, 19] {
         p.metadata.insert(MetaKey::new(key), 12345);
     }
     assert!(
@@ -145,7 +151,7 @@ fn a4_logs_boot_and_queue_loss_without_electing_a_logging_switch() {
     use competitive_net_sim::controller::{ControllerAction, PortDrops};
     let mut sw = switch(4_000_000);
     let boot = sw.controller.on_timer(Duration::ZERO);
-    assert!(boot.iter().any(|a|matches!(a,ControllerAction::LogWrite {bytes} if String::from_utf8_lossy(bytes).contains("BOOT build=a4-reliable-log-v2"))));
+    assert!(boot.iter().any(|a|matches!(a,ControllerAction::LogWrite {bytes} if String::from_utf8_lossy(bytes).contains("BOOT build=a4-r6-filter-v1"))));
     assert!(
         !boot
             .iter()
@@ -161,4 +167,86 @@ fn a4_logs_boot_and_queue_loss_without_electing_a_logging_switch() {
         }],
     );
     assert!(next.iter().any(|a|matches!(a,ControllerAction::LogWrite {bytes} if String::from_utf8_lossy(bytes).contains("QUEUE_LOSS port=1 dropped=7"))));
+}
+
+
+fn filtered_switch() -> Switch {
+    let mut info = wire::A4InfoW {
+        as_id: 1, switches: vec![11], queue_bytes: 12500,
+        own: vec![wire::A4PrefixW { addr: 0x0a010100, len: 24, switch: 11, port: 2, class: 1 }],
+        ..Default::default()
+    };
+    for (port, peer_as, rel) in [(1,100,wire::A4_TIER1),(3,2,wire::A4_PEER),
+        (4,3,wire::A4_PROVIDER),(5,4,wire::A4_CUSTOMER),(6,5,0),(7,6,wire::A4_BACKUP)] {
+        info.borders.push(wire::A4BorderW { switch:11,port,peer_as,rel });
+    }
+    for (addr,port,rel,as_path) in [(0,1,wire::A4_TIER1,vec![100]),
+        (0x0a020000,3,wire::A4_PEER,vec![2]),
+        (0x0a030000,4,wire::A4_PROVIDER,vec![3]),
+        (0x0a040000,5,wire::A4_CUSTOMER,vec![4]),
+        (0x0a090000,3,wire::A4_PEER,vec![2,9])] {
+        info.routes.push(wire::A4RouteW {addr,len:if addr==0 {0} else {16},switch:11,port,rel,as_path,med:0});
+    }
+    switch_info(info,(1..=7).collect(),vec![40_000_000;7])
+}
+
+#[test]
+fn border_filter_obeys_exports_on_actual_wasm_pipeline() {
+    use competitive_net_sim::types::PortId;
+    // (ingress, destination, permitted). Every case is evaluated with hostile
+    // metadata, so a miss must not inherit permission from a prior AS.
+    for (ingress,dest,permit) in [
+        (3,0x0a010101,true),  // our home from a peer
+        (6,0x0a010101,true),  // our home even without an agreement
+        (3,0x0a040101,true),  // customer route exported to peer
+        (3,0x0a030101,false), // provider route not exported to peer
+        (4,0x0a090101,false), // peer route not exported to provider
+        (5,0x0a090101,true),  // peer route exported to customer
+        (3,0x08080808,false), // no default transit for peers
+        (5,0x08080808,false), // host never exports Tier-1 routes
+        (6,0x0a030101,false), // physical port without agreement
+        (6,0x0a050101,true),  // neighbour's own destination exception
+        (1,0x0a030101,true),  // Tier-1 bypass
+        (7,0x0a010101,true),  // backup delivery to our own blocks
+    ] {
+        let mut sw=filtered_switch();
+        let mut p=packet(dest,wire::A4_WEB);
+        p.ingress_port=Some(PortId::new(ingress));
+        for key in [8,9,10,16,17,18,19] {p.metadata.insert(MetaKey::new(key),u64::MAX);}
+        let outcome=sw.process_pipeline(&mut p);
+        assert_eq!(matches!(outcome,PipelineOutcome::Forward {..}),permit,
+            "ingress={ingress} dest={dest:08x} outcome={outcome:?}");
+    }
+}
+
+#[test]
+fn probe_protocol_from_a_border_cannot_bypass_filter_or_routing() {
+    use competitive_net_sim::types::PortId;
+    let mut sw=filtered_switch();
+    let mut p=packet(0x08080808,wire::A4_WEB);
+    p.ingress_port=Some(PortId::new(3));
+    p.ip_proto=90;
+    p.ip_src=IpAddr(0xe0001000);
+    for key in [8,9,16,17] {p.metadata.insert(MetaKey::new(key),u64::MAX);}
+    assert!(matches!(sw.process_pipeline(&mut p),PipelineOutcome::Drop));
+}
+
+
+#[test]
+fn economic_admission_preserves_company_calls_and_foreign_traffic() {
+    let economic = std::env::var("A4_TEST_ECONOMIC").as_deref() == Ok("1");
+    for (src,dst,class,should_drop) in [
+        (0x0a010101,0x0a080101,wire::A4_WEB,economic),
+        (0x0a018101,0x0a080101,wire::A4_VIDEO,economic),
+        (0x0a010101,0x0a020101,wire::A4_WEB,false),
+        (0x0a010101,0x0a020101,wire::A4_VIDEO,false),
+        (0x0a020101,0x0a080101,wire::A4_VIDEO,false),
+        (0x0a010101,0x0a080101,wire::A4_CALLS,false),
+    ] {
+        let mut sw=switch(40_000_000);
+        let mut p=packet(dst,class); p.ip_src=IpAddr(src);
+        let outcome=sw.process_pipeline(&mut p);
+        assert_eq!(matches!(outcome,PipelineOutcome::Drop),should_drop,
+            "src={src:08x} dst={dst:08x} class={class} outcome={outcome:?}");
+    }
 }

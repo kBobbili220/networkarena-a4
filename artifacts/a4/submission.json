@@ -1,21 +1,39 @@
 {
-  "variant": "reliable",
-  "build": "a4-reliable-log-v2",
-  "sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
-  "bytes": 246582,
-  "validation_profile": "focused logging regression",
-  "validation_cases": 4,
-  "logging_validation": "artifacts/a4/logging/validation.json",
-  "previous_release": {
-    "sha256": "9cf41b086d4c47921f83eff83479efa4519640019d5edc79303b7e206eb30b3a",
-    "manifest": "artifacts/a4/submission-before-logging.json",
-    "validation_cases": 28
+  "build": "a4-r6-filter-v1",
+  "variant": "economic",
+  "features": [
+    "economic-bulk"
+  ],
+  "sha256": "a981db24a1ba6411ba8f965fafe1e12a13f832b415fc15b866a3734593e0a689",
+  "bytes": 267667,
+  "pipeline_stages": 8,
+  "recirculation": false,
+  "validation_profile": "R6 focused paired economics, border defense, failure and replay checks",
+  "validation_cases": 189,
+  "exact_selected_byte_cases": 49,
+  "validation_summary": "artifacts/a4/r6/validation-summary.json",
+  "rules_sha256": "dcac7a2af1d867f9d167395b76f450ca1fc79759ba0494423c0968417bbfba09",
+  "sources": {
+    "examples/a4_reliable/Cargo.toml": "21d9c79067b07eee15ce3baead3cab46b59a0b297e9af032b58eb9aaa63ea4f7",
+    "examples/a4_reliable/Cargo.lock": "b4578b5c3135e622fbe46da1e6db7a2367d9b40bedf8906bfb4e30328fdb338d",
+    "examples/a4_reliable/src/border.rs": "5c4a4fb84479f0c0b4752e1054b386e62ec99f8907764c0a60883d7a45fd635e",
+    "examples/a4_reliable/src/diagnostics.rs": "05b893a8313a85e6fec0d13ce9c8215679aba98ca8c747797e4cecd0c11506bb",
+    "examples/a4_reliable/src/filter.rs": "50564e226a6deb873f83a808547e42daf135e7a74fdd01f57004d4bba5f5950e",
+    "examples/a4_reliable/src/guard.rs": "52ecb421f0585f7c7cb22d58cdffe6de70a3e47d804f8b3dccc789c8ff5935d0",
+    "examples/a4_reliable/src/health.rs": "97f89da4671f4e670e1dc84edcb3f20e6ef64dbc91751ee760b50ef82ab175e0",
+    "examples/a4_reliable/src/lib.rs": "f3e970e98caf0987172d64517c8cf198468736fbe15e500f6c5bfaf44561f3ff",
+    "examples/a4_reliable/src/policy.rs": "026d44d8b23bb93eacfeba3e9e5c790afdcc1a6f37d6346defdd5b754eacadb8",
+    "examples/a4_reliable/src/router.rs": "efb4604e0395397d2abc18f40564587acfe1f05f76944dd378e9a64544cb2377",
+    "examples/a4_reliable/src/tests.rs": "9c40fa6b6ed12eeb6493dc508c1447f0a4c3ae8f174ea4269e16d0a98da77353"
   },
-  "exhaustive_matrix": "optional; not run for logging-only release",
-  "website_submission": "pending manual upload and dry run",
-  "rules_sha256": "818cc2558f319dc8a3d158dfb5d0d6d60f2da262f78410f1cbbf2e047703b2cb",
+  "rollback_sha256": "6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678",
+  "safe_alternative_sha256": "fd00c3b92c2a96179ee5b23368cae7be0e6cb589f2476dcbaa3ff3f054a577b5",
+  "rebuild": "cargo build --offline --locked --release --target wasm32-unknown-unknown --manifest-path examples/a4_reliable/Cargo.toml --features economic-bulk",
+  "website_submission": "requires manual upload, dry run and acceptance verification",
   "limitations": [
-    "Switch logs cannot observe final utility or company q; use host statements.",
-    "Queue-loss counts exclude data-plane guard drops and upstream losses."
+    "Opponents use modeled programs and agreements; no live score forecast.",
+    "Physical remote-link details and third-party agreements are not exposed by the API.",
+    "Model settlements reproduce published terms, not the offered agreement-file WASM.",
+    "R5 W3 has no outgoing Tier-1 meter traffic; its modeled economic gain is not a live estimate."
   ]
 }

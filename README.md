@@ -5,6 +5,36 @@ experiments in [`tools/a4`](tools/a4) and the operating guide in
 [`docs/a4-strategy.md`](docs/a4-strategy.md). Build and validation outputs are
 under `artifacts/a4`; `switch.wasm` is the selected submission when packaged.
 
+**Round 6:** see [`summaries/round6-submission.md`](summaries/round6-submission.md)
+for the current rules, missing peerings and manual cutoff actions. The selected
+release and its exact feature set are recorded in `artifacts/a4/r6/release.json`.
+The read-only website API is documented in [`Website-read-API.md`](Website-read-API.md);
+agents must not use login tokens or script the website's pages or forms.
+
+Offline R6 experiments (private API exports and the preserved pre-R6 rollback
+must already be in `artifacts/a4/r6`; do not rebuild inputs during a run):
+
+```sh
+python3 tools/a4/round6.py --build
+python3 tools/a4/round6.py --stage screen --jobs 4
+python3 tools/a4/round6.py --stage robust --jobs 4
+```
+
+After reviewing the paired results, freeze the chosen candidate before final
+validation. The R6 selection was the economic build:
+
+```sh
+cp artifacts/a4/r6/economic.wasm artifacts/a4/r6/selected.wasm
+python3 tools/a4/round6.py --stage final --jobs 4
+python3 tools/a4/round6.py --stage audit --jobs 2
+python3 tools/a4/package_r6.py
+```
+
+The ordinary build includes the border filter. `--features economic-bulk` adds
+selective outgoing Tier-1 bulk admission; `short-paths` is an experimental policy,
+not an instruction to enable it. Experiment opponents and model settlements are
+offline fixtures and are never uploaded as the switch program or agreement files.
+
 Your team runs one AS in each of four worlds. You write one program,
 `switch.wasm`: it runs on every switch of your AS (exit, queueing,
 failover), and it holds your routing policy (which route you use to each

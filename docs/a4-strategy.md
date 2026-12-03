@@ -1,6 +1,8 @@
 # A4 operating strategy
 
-Our objective is the sum of 36 normalized world-round scores. Optimize measured
+For R6, read [`../summaries/round6-submission.md`](../summaries/round6-submission.md)
+first: the live rules supersede the original schedule and expired legacy offers.
+Round 1 was practice; R2–R9 count, for 32 normalized world-round scores. Optimize measured
 utility and preserve service during failures; record evidence for the five-page
 report (25% of the grade). Practice utility is not an official leaderboard score:
 the actual round's floor, par, neighbours, and traffic are unavailable locally.
@@ -23,8 +25,10 @@ the actual round's floor, par, neighbours, and traffic are unavailable locally.
 6. Before each cutoff, verify the accepted program, signed terms, effective
    rounds, renewals, hardware installation, and any rule changes manually.
 
-There is no game API. R34 requires a person to make every website click. Do not
-share our switch program with other teams. Partners implement and test their own
+RD-09 permits the read-only API described in `Website-read-API.md`, using the
+`NA4_KEY` environment variable. Never use the team's login token or script
+website pages/forms. A person makes every bid, signature, upload and message.
+Do not share our switch program with other teams. Partners implement and test their own
 forwarding; cooperative local fixtures use our program only inside our simulator.
 
 ## Program behavior
@@ -69,6 +73,15 @@ far-side transit. Policy calls are stateless and cannot use live switch state.
   uses the Tier-1 fallback (or drops if none is reachable). More-specific local
   delivery remains preferred. This contains a partner's broken failover without
   requiring the partner to run our code.
+- The R6 border filter uses the routing policy's export permissions to reject
+  unannounced transit, including traffic arriving on physical ports without an
+  agreement. Own destinations and valid customer/backup traffic remain usable.
+  The compact probe pipeline leaves the combined program at eight stages.
+- The optional `economic-bulk` feature drops our own outgoing Web/Video over
+  the Tier-1 to destinations outside our sector, where the verified $1/Mb
+  home payment is below the $1.50/Mb fee. It does not drop incoming traffic or
+  local-sector company deliveries. Enable only the feature set in the tested
+  release manifest; practice gains are not live forecasts.
 
 The program can change exits to the neighbour selected before the round, or use
 its Tier-1 default. It cannot dynamically ask the policy for an unselected peer's
@@ -80,7 +93,7 @@ not the neighbour's end-to-end quality or fulfilment of a paid contract.
 
 The handout does not mandate `log_write`. Its Section 9 requires a five-page
 report grounded in replays and statements; logs help explain those observations.
-The logging build identifies itself as `a4-reliable-log-v2` in each switch's BOOT
+The R6 build identifies itself as `a4-r6-filter-v1` in each switch's BOOT
 line. A4 accepts writes from every switch; the SDK's single elected logger
 comments describe A3, so this program does not elect a logging switch.
 

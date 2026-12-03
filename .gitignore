@@ -102,3 +102,10 @@ Desktop.ini
 !/artifacts/a4/logging/
 /artifacts/a4/logging/*
 !/artifacts/a4/logging/validation.json
+
+# R6 release summary; private API snapshots and full experiment runs stay local.
+!/artifacts/a4/r6/
+/artifacts/a4/r6/*
+!/artifacts/a4/r6/report.md
+!/artifacts/a4/r6/release.json
+!/artifacts/a4/r6/validation-summary.json

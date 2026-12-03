@@ -7,6 +7,65 @@ pub const TABLE: u32 = 6;
 pub const FALLBACK: u32 = 7;
 pub const TIER1: u64 = 1u64 << 32;
 
+/// At the published prices, an outgoing home Web/Video Mb through Tier-1
+/// costs $1.50 and earns at most $1. Avoid this only for our own source
+/// addresses and destinations outside our sector. Local company deliveries,
+/// backups, incoming traffic and other ASes' transit are left unchanged.
+/// An opt-in experiment, selected for release only after paired validation.
+pub fn economic_bulk(setup: &mut ProgramSetup, as_id: u32) {
+    if !(1..=32).contains(&as_id) { return }
+    let source = 0x0a00_0000u64 | (as_id as u64) << 16;
+    let first = ((as_id - 1) / 4) * 4 + 1;
+    let low = 0x0a00_0000u64 | (first as u64) << 16;
+    let high = low + (4 << 16);
+    let text = format!("
+        stage alu=24 mem=0
+            loadm r0, m10
+            const r1, {TIER1}
+            eq r0, r0, r1
+            const r7, 0
+            eq r0, r0, r7
+            bif r0 -> 32
+            load r0, ip_dscp
+            const r1, 1
+            eq r2, r0, r1
+            const r1, 2
+            eq r3, r0, r1
+            or r2, r2, r3
+            eq r2, r2, r7
+            bif r2 -> 32
+            load r0, ip_src
+            const r1, 4294901760
+            and r0, r0, r1
+            const r1, {source}
+            eq r0, r0, r1
+            eq r0, r0, r7
+            bif r0 -> 32
+            load r0, ip_dst
+            const r1, {low}
+            lt r2, r0, r1
+            const r1, {high}
+            lt r3, r0, r1
+            const r4, 0
+            eq r3, r3, r4
+            or r2, r2, r3
+            eq r2, r2, r4
+            bif r2 -> 32
+            drop
+            noop
+    ");
+    let extra = text::parse_tiny_program(&text).unwrap().stages.remove(0);
+    let mut program = setup.clone().into_wire().program;
+    let stage = program.stages.last_mut().unwrap();
+    let offset = stage.instrs.len() as u32;
+    stage.max_alu_ops += extra.max_alu_ops;
+    for mut instruction in extra.instrs {
+        if let Instr::BranchIf { target, .. } = &mut instruction { *target += offset; }
+        stage.instrs.push(instruction);
+    }
+    setup.set_program(program);
+}
+
 pub fn entries(
     info: &wire::A4InfoW,
     me: u32,

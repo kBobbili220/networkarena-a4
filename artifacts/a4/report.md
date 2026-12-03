@@ -1,21 +1,29 @@
-# A4 logging build — focused validation
+# Round 6 selected switch program
 
-Custom log_write calls are not mandatory. Handout Section 9 requires evidence from replays and statements for the five-page final report; these diagnostics support that work.
+Ready for manual upload: `switch.wasm` (267,667 bytes).
+SHA-256: `a981db24a1ba6411ba8f965fafe1e12a13f832b415fc15b866a3734593e0a689`.
 
-Artifact: `switch.wasm` (246,582 bytes), build `a4-reliable-log-v2`.
-SHA-256: `6041bad71e6a4afafe71f439ccd2f096ba135f0437d6099e77eff14977a21678`.
+The selected build adds announcement-based border filtering and selective
+admission of our own loss-making outgoing Tier-1 Web/Video traffic. It retains
+the usual routing policy, failover, probes, priority queues and bounded logging.
+It uses eight stages without recirculation. Dumping, blackholing and throttling
+are not enabled.
 
-Normal and landslide runs were compared with the previous release. Every AS’s complete statement was identical before and after adding logging. Four native WASM pipeline tests and twelve program unit tests passed, including logging content, queue-loss aggregation, and bounded budgets.
+Validation: 189 valid simulations, 17 passing replay audits, 13 program tests
+in both profiles, and 7 compiled-WASM tests on the exact selected bytes.
+The exact final bytes were used in 49 simulations. No false declarations,
+persistent loops or customer TTL drops appeared in the audits; link recovery
+checks remained within 500 ms. The largest team log was 19,416 bytes.
 
-| Run | Utility before and after | Log size |
-|---|---:|---:|
-| normal | $-36.99 | 8,617 bytes |
-| landslide | $-206.73 | 17,857 bytes |
+- [Detailed comparisons and model limitations](r6/report.md)
+- [Release manifest and source hashes](r6/release.json)
+- [Validation summary](r6/validation-summary.json)
+- [Manual agreement actions and cutoff checklist](../../summaries/round6-submission.md)
 
-Both runs logged from all four switches, remained under 64 KiB, and passed replay checks for false link declarations, persistent customer revisits, and customer TTL drops.
+Practice-world gains are not live score predictions. The real Round 5 incoming
+traffic and opponent routes differ materially from the model. Restoring the
+three missing sector peerings remains the highest-priority manual action.
 
-Log contents: BOOT/CONNECTIVITY/PORT configuration; LINK_STATE failures and recovery; FIB_UPDATE/FIB_CHANGE forwarding changes; HEALTH counters; and QUEUE_LOSS summaries. Actual utility, company delivery quality, and settlement payments must still be read from host statements.
-
-Examples: [normal log](logging/normal-after.log), [landslide log](logging/landslide-after.log). The exhaustive matrix remains optional and was not run for this logging-only release.
-
-Upload the new switch.wasm manually to see these logs in the website dry run. R34 prohibits website automation.
+Website upload, dry-run acceptance and agreement signatures are still required.
+The previous packaged artifact is preserved locally as `r6/rollback.wasm`;
+the filter-only alternative is `r6/safe.wasm`.

@@ -1,0 +1,680 @@
+{
+  "simulations": 189,
+  "valid": 189,
+  "healthy_equivalence": [
+    {
+      "world": 1,
+      "seed": 100,
+      "all_statements_identical": true
+    },
+    {
+      "world": 1,
+      "seed": 101,
+      "all_statements_identical": true
+    },
+    {
+      "world": 2,
+      "seed": 100,
+      "all_statements_identical": true
+    },
+    {
+      "world": 2,
+      "seed": 101,
+      "all_statements_identical": true
+    },
+    {
+      "world": 3,
+      "seed": 100,
+      "all_statements_identical": true
+    },
+    {
+      "world": 3,
+      "seed": 101,
+      "all_statements_identical": true
+    },
+    {
+      "world": 4,
+      "seed": 100,
+      "all_statements_identical": true
+    },
+    {
+      "world": 4,
+      "seed": 101,
+      "all_statements_identical": true
+    }
+  ],
+  "economic_comparisons": [
+    {
+      "world": 1,
+      "seed": 100,
+      "failure": "normal",
+      "load": 1,
+      "delta": {
+        "home": -225.52,
+        "company": 0.150825,
+        "received": 0,
+        "paid": 0.0,
+        "tier1": -343.32,
+        "utility": 117.950825
+      }
+    },
+    {
+      "world": 1,
+      "seed": 100,
+      "failure": "crossing",
+      "load": 1,
+      "delta": {
+        "home": -280.64,
+        "company": 6.771313,
+        "received": 0,
+        "paid": -1.152,
+        "tier1": -403.56,
+        "utility": 130.843313
+      }
+    },
+    {
+      "world": 1,
+      "seed": 100,
+      "failure": "pass",
+      "load": 1,
+      "delta": {
+        "home": -280.64,
+        "company": 7.142957,
+        "received": 0,
+        "paid": -1.152,
+        "tier1": -403.56,
+        "utility": 131.214957
+      }
+    },
+    {
+      "world": 1,
+      "seed": 100,
+      "failure": "normal",
+      "load": 1.5,
+      "delta": {
+        "home": -282.88,
+        "company": -1.686635,
+        "received": 0,
+        "paid": 0.0,
+        "tier1": -519.12,
+        "utility": 234.553365
+      }
+    },
+    {
+      "world": 1,
+      "seed": 101,
+      "failure": "normal",
+      "load": 1,
+      "delta": {
+        "home": -231.2,
+        "company": -0.255293,
+        "received": 0,
+        "paid": 0.0,
+        "tier1": -350.88,
+        "utility": 119.424707
+      }
+    },
+    {
+      "world": 1,
+      "seed": 101,
+      "failure": "crossing",
+      "load": 1,
+      "delta": {
+        "home": -288.8,
+        "company": 5.349786,
+        "received": 0,
+        "paid": -1.856,
+        "tier1": -412.2,
+        "utility": 130.605786
+      }
+    },
+    {
+      "world": 1,
+      "seed": 101,
+      "failure": "pass",
+      "load": 1,
+      "delta": {
+        "home": -288.8,
+        "company": 5.5948,
+        "received": 0,
+        "paid": -1.856,
+        "tier1": -412.2,
+        "utility": 130.8508
+      }
+    },
+    {
+      "world": 1,
+      "seed": 101,
+      "failure": "normal",
+      "load": 1.5,
+      "delta": {
+        "home": -280.72,
+        "company": 0.822241,
+        "received": 0,
+        "paid": 0.0,
+        "tier1": -523.2,
+        "utility": 243.302241
+      }
+    },
+    {
+      "world": 2,
+      "seed": 100,
+      "failure": "normal",
+      "load": 1,
+      "delta": {
+        "home": -314.88,
+        "company": -0.083341,
+        "received": 0,
+        "paid": 0,
+        "tier1": -477.0,
+        "utility": 162.036659
+      }
+    },
+    {
+      "world": 2,
+      "seed": 100,
+      "failure": "crossing",
+      "load": 1,
+      "delta": {
+        "home": -351.36,
+        "company": 7.091956,
+        "received": 0,
+        "paid": 0,
+        "tier1": -507.0,
+        "utility": 162.731956
+      }
+    },
+    {
+      "world": 2,
+      "seed": 100,
+      "failure": "pass",
+      "load": 1,
+      "delta": {
+        "home": -351.36,
+        "company": 7.501235,
+        "received": 0,
+        "paid": 0,
+        "tier1": -507.0,
+        "utility": 163.141235
+      }
+    },
+    {
+      "world": 2,
+      "seed": 100,
+      "failure": "normal",
+      "load": 1.5,
+      "delta": {
+        "home": -385.68,
+        "company": 2.907572,
+        "received": 0,
+        "paid": 0,
+        "tier1": -689.88,
+        "utility": 307.107572
+      }
+    },
+    {
+      "world": 2,
+      "seed": 101,
+      "failure": "normal",
+      "load": 1,
+      "delta": {
+        "home": -318.96,
+        "company": 0.015921,
+        "received": 0,
+        "paid": 0,
+        "tier1": -485.52,
+        "utility": 166.575921
+      }
+    },
+    {
+      "world": 2,
+      "seed": 101,
+      "failure": "crossing",
+      "load": 1,
+      "delta": {
+        "home": -359.28,
+        "company": 7.84599,
+        "received": 0,
+        "paid": 0,
+        "tier1": -519.48,
+        "utility": 168.04599
+      }
+    },
+    {
+      "world": 2,
+      "seed": 101,
+      "failure": "pass",
+      "load": 1,
+      "delta": {
+        "home": -359.28,
+        "company": 8.217008,
+        "received": 0,
+        "paid": 0,
+        "tier1": -519.48,
+        "utility": 168.417008
+      }
+    },
+    {
+      "world": 2,
+      "seed": 101,
+      "failure": "normal",
+      "load": 1.5,
+      "delta": {
+        "home": -380.96,
+        "company": 3.139606,
+        "received": 0,
+        "paid": 0,
+        "tier1": -705.36,
+        "utility": 327.539606
+      }
+    },
+    {
+      "world": 3,
+      "seed": 100,
+      "failure": "normal",
+      "load": 1,
+      "delta": {
+        "home": -388.32,
+        "company": 0.072443,
+        "received": 0,
+        "paid": 0.0,
+        "tier1": -597.0,
+        "utility": 208.752443
+      }
+    },
+    {
+      "world": 3,
+      "seed": 100,
+      "failure": "crossing",
+      "load": 1,
+      "delta": {
+        "home": -411.04,
+        "company": 8.009701,
+        "received": 0,
+        "paid": 0.576,
+        "tier1": -608.4,
+        "utility": 204.793701
+      }
+    },
+    {
+      "world": 3,
+      "seed": 100,
+      "failure": "pass",
+      "load": 1,
+      "delta": {
+        "home": -411.04,
+        "company": 8.325742,
+        "received": 0,
+        "paid": 0.576,
+        "tier1": -608.4,
+        "utility": 205.109742
+      }
+    },
+    {
+      "world": 3,
+      "seed": 100,
+      "failure": "normal",
+      "load": 1.5,
+      "delta": {
+        "home": -466.96,
+        "company": 3.666352,
+        "received": 0,
+        "paid": 0.0,
+        "tier1": -846.6,
+        "utility": 383.306352
+      }
+    },
+    {
+      "world": 3,
+      "seed": 101,
+      "failure": "normal",
+      "load": 1,
+      "delta": {
+        "home": -394.24,
+        "company": 0.013202,
+        "received": 0,
+        "paid": 0.0,
+        "tier1": -601.2,
+        "utility": 206.973202
+      }
+    },
+    {
+      "world": 3,
+      "seed": 101,
+      "failure": "crossing",
+      "load": 1,
+      "delta": {
+        "home": -417.36,
+        "company": 4.945609,
+        "received": 0,
+        "paid": 0.192,
+        "tier1": -612.96,
+        "utility": 200.353609
+      }
+    },
+    {
+      "world": 3,
+      "seed": 101,
+      "failure": "pass",
+      "load": 1,
+      "delta": {
+        "home": -417.36,
+        "company": 5.194392,
+        "received": 0,
+        "paid": 0.192,
+        "tier1": -612.96,
+        "utility": 200.602392
+      }
+    },
+    {
+      "world": 3,
+      "seed": 101,
+      "failure": "normal",
+      "load": 1.5,
+      "delta": {
+        "home": -477.36,
+        "company": 2.466533,
+        "received": 0,
+        "paid": 0.0,
+        "tier1": -853.2,
+        "utility": 378.306533
+      }
+    },
+    {
+      "world": 4,
+      "seed": 100,
+      "failure": "normal",
+      "load": 1,
+      "delta": {
+        "home": -386.56,
+        "company": 0.0,
+        "received": 0,
+        "paid": 0,
+        "tier1": -587.16,
+        "utility": 200.6
+      }
+    },
+    {
+      "world": 4,
+      "seed": 100,
+      "failure": "crossing",
+      "load": 1,
+      "delta": {
+        "home": -407.6,
+        "company": 9.807984,
+        "received": 0,
+        "paid": 0,
+        "tier1": -596.04,
+        "utility": 198.247984
+      }
+    },
+    {
+      "world": 4,
+      "seed": 100,
+      "failure": "pass",
+      "load": 1,
+      "delta": {
+        "home": -407.6,
+        "company": 10.339679,
+        "received": 0,
+        "paid": 0,
+        "tier1": -596.04,
+        "utility": 198.779679
+      }
+    },
+    {
+      "world": 4,
+      "seed": 100,
+      "failure": "normal",
+      "load": 1.5,
+      "delta": {
+        "home": -474.8,
+        "company": 3.613211,
+        "received": 0,
+        "paid": 0,
+        "tier1": -837.36,
+        "utility": 366.173211
+      }
+    },
+    {
+      "world": 4,
+      "seed": 101,
+      "failure": "normal",
+      "load": 1,
+      "delta": {
+        "home": -392.8,
+        "company": 0.085257,
+        "received": 0,
+        "paid": 0,
+        "tier1": -598.2,
+        "utility": 205.485257
+      }
+    },
+    {
+      "world": 4,
+      "seed": 101,
+      "failure": "crossing",
+      "load": 1,
+      "delta": {
+        "home": -415.44,
+        "company": 6.535164,
+        "received": 0,
+        "paid": 0,
+        "tier1": -610.56,
+        "utility": 201.655164
+      }
+    },
+    {
+      "world": 4,
+      "seed": 101,
+      "failure": "pass",
+      "load": 1,
+      "delta": {
+        "home": -415.44,
+        "company": 6.883837,
+        "received": 0,
+        "paid": 0,
+        "tier1": -610.56,
+        "utility": 202.003837
+      }
+    },
+    {
+      "world": 4,
+      "seed": 101,
+      "failure": "normal",
+      "load": 1.5,
+      "delta": {
+        "home": -457.92,
+        "company": 3.145538,
+        "received": 0,
+        "paid": 0,
+        "tier1": -851.16,
+        "utility": 396.385538
+      }
+    }
+  ],
+  "dumping_protection": [
+    {
+      "seed": 100,
+      "delta": {
+        "home": 10.48,
+        "company": 24.149248,
+        "received": 0,
+        "paid": -86.72,
+        "tier1": -186.48,
+        "utility": 307.829248
+      }
+    },
+    {
+      "seed": 101,
+      "delta": {
+        "home": 20.96,
+        "company": 18.853026,
+        "received": 0,
+        "paid": -78.208,
+        "tier1": -193.8,
+        "utility": 311.821026
+      }
+    }
+  ],
+  "audits": [
+    {
+      "path": "artifacts/a4/r6/runs/w1-s100-base-selected-crossing-x1",
+      "world": 1,
+      "failure": "crossing",
+      "scenario": "base",
+      "sha256": "3157c512dd9ed98598a4b01f5077592bbc095aba51517e10d52dd8ab2428b975",
+      "team_log_bytes": 18977,
+      "link_declarations": 4
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w1-s100-base-selected-normal-x1",
+      "world": 1,
+      "failure": "normal",
+      "scenario": "base",
+      "sha256": "2ddc66b2fe46a19efbc4a25c1e3aa578e1f899991cace0c668feeec97084fc49",
+      "team_log_bytes": 7959,
+      "link_declarations": 0
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w2-s100-base-selected-normal-x1",
+      "world": 2,
+      "failure": "normal",
+      "scenario": "base",
+      "sha256": "2ddc66b2fe46a19efbc4a25c1e3aa578e1f899991cace0c668feeec97084fc49",
+      "team_log_bytes": 8116,
+      "link_declarations": 0
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w1-s100-base-selected-pass-x1",
+      "world": 1,
+      "failure": "pass",
+      "scenario": "base",
+      "sha256": "3157c512dd9ed98598a4b01f5077592bbc095aba51517e10d52dd8ab2428b975",
+      "team_log_bytes": 18977,
+      "link_declarations": 4
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w2-s100-base-selected-crossing-x1",
+      "world": 2,
+      "failure": "crossing",
+      "scenario": "base",
+      "sha256": "75135e470c76e5a2b9b6c012f40c8c1119d3afa81f4db909c888586909c826d7",
+      "team_log_bytes": 19132,
+      "link_declarations": 4
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w2-s100-base-selected-pass-x1",
+      "world": 2,
+      "failure": "pass",
+      "scenario": "base",
+      "sha256": "75135e470c76e5a2b9b6c012f40c8c1119d3afa81f4db909c888586909c826d7",
+      "team_log_bytes": 19132,
+      "link_declarations": 4
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w3-s100-base-selected-normal-x1",
+      "world": 3,
+      "failure": "normal",
+      "scenario": "base",
+      "sha256": "8fffa9be5b3586c383ea479de8246d55225dc6b22d017d302382fc5323867611",
+      "team_log_bytes": 8146,
+      "link_declarations": 0
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w3-s100-base-selected-crossing-x1",
+      "world": 3,
+      "failure": "crossing",
+      "scenario": "base",
+      "sha256": "94edb385a529b78dbba9d353383e904a1c6edf59ec28006bb3e361673635937d",
+      "team_log_bytes": 19416,
+      "link_declarations": 4
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w3-s100-base-selected-pass-x1",
+      "world": 3,
+      "failure": "pass",
+      "scenario": "base",
+      "sha256": "94edb385a529b78dbba9d353383e904a1c6edf59ec28006bb3e361673635937d",
+      "team_log_bytes": 19416,
+      "link_declarations": 4
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w4-s100-base-selected-normal-x1",
+      "world": 4,
+      "failure": "normal",
+      "scenario": "base",
+      "sha256": "2ddc66b2fe46a19efbc4a25c1e3aa578e1f899991cace0c668feeec97084fc49",
+      "team_log_bytes": 7957,
+      "link_declarations": 0
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w4-s100-base-selected-crossing-x1",
+      "world": 4,
+      "failure": "crossing",
+      "scenario": "base",
+      "sha256": "f276fe75b68302b5b973107408f64dcf0cfb1ae7f6629efb8b6ef142dea304b3",
+      "team_log_bytes": 18977,
+      "link_declarations": 4
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w4-s100-base-selected-pass-x1",
+      "world": 4,
+      "failure": "pass",
+      "scenario": "base",
+      "sha256": "f276fe75b68302b5b973107408f64dcf0cfb1ae7f6629efb8b6ef142dea304b3",
+      "team_log_bytes": 18977,
+      "link_declarations": 4
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w1-s100-attacked-selected-normal-x1",
+      "world": 1,
+      "failure": "normal",
+      "scenario": "attacked",
+      "sha256": "2ddc66b2fe46a19efbc4a25c1e3aa578e1f899991cace0c668feeec97084fc49",
+      "team_log_bytes": 7959,
+      "link_declarations": 0
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w1-s100-both-backups-selected-crossing-x1",
+      "world": 1,
+      "failure": "crossing",
+      "scenario": "both-backups",
+      "sha256": "f1630c33205e531e4cd736714e11c2a6fb306e30bfd3a289888e057b9d133a07",
+      "team_log_bytes": 18977,
+      "link_declarations": 4
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w1-s100-base-selected-border-x1",
+      "world": 1,
+      "failure": "border",
+      "scenario": "base",
+      "sha256": "b939bc72dcdb241b3ba87c05806743aa7f5568a407d5e3f460350c34b667cb2e",
+      "team_log_bytes": 10599,
+      "link_declarations": 2
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w1-s100-base-selected-ixp-x1",
+      "world": 1,
+      "failure": "ixp",
+      "scenario": "base",
+      "sha256": "f8d80a95479df4a7d44a00f329a0510b1cd829fb1f099f8096d2936f59bc18b3",
+      "team_log_bytes": 16248,
+      "link_declarations": 7
+    },
+    {
+      "path": "artifacts/a4/r6/runs/w1-s100-base-selected-access-x1",
+      "world": 1,
+      "failure": "access",
+      "scenario": "base",
+      "sha256": "38c5f0120b5efc4e991aa143575d1edb382a073847adc0d0ca94395b1b7419cc",
+      "team_log_bytes": 18916,
+      "link_declarations": 4
+    }
+  ],
+  "unit_tests": {
+    "program_default": 13,
+    "program_economic": 13,
+    "wasm_selected": 7
+  }
+}

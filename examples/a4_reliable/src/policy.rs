@@ -31,8 +31,8 @@ pub fn rank(input: &RankInputW) -> usize {
             let r = &input.routes[i];
             (
                 r.rel == wire::A4_TIER1,
-                cost(r.rel),
-                r.as_path.len(),
+                if cfg!(feature = "short-paths") { r.as_path.len() } else { cost(r.rel) },
+                if cfg!(feature = "short-paths") { cost(r.rel) } else { r.as_path.len() },
                 r.as_path.clone(),
             )
         })

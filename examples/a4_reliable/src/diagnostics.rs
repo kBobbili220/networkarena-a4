@@ -2,7 +2,7 @@
 use std::collections::{BTreeMap, BTreeSet};
 use switch_program_sdk::*;
 
-pub const BUILD: &str = "a4-reliable-log-v2";
+pub const BUILD: &str = "a4-r6-filter-v1";
 const SECOND: u64 = 1_000_000_000;
 
 pub struct Diagnostics {

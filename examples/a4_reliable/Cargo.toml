@@ -13,6 +13,8 @@ nearest-exit = []
 fifo = []
 split-priority = []
 no-border-probes = []
+economic-bulk = []
+short-paths = []
 
 [dependencies]
 switch_program_sdk = { path = "../../switch_program_sdk" }
