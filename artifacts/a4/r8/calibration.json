@@ -1,0 +1,89 @@
+{
+  "assumptions": [
+    "Opponent forwarding uses starter code. Shadow customer relationships reproduce the selected exports observed in our R7 FIB; they are route abstractions, not claims about real contracts.",
+    "Unobserved nearby and cross-ring far-side relationships assume free peering; private alternative paths remain unknown.",
+    "Only the observed portion of remote links is known; their hidden upstream leg is assumed 12 ms, 5 Mbps scaled.",
+    "Actual opponent blackholing/throttling and R7 private traffic seed are unavailable.",
+    "Legacy on-time settlement fixture models published terms; it does not execute modern agreement WASM.",
+    "Replay packet snapshots omit DSCP; class-level delivery calibration uses official statements."
+  ],
+  "passed": false,
+  "worlds": [
+    {
+      "actual": {
+        "calls_fraction": 0.9572649572649573,
+        "tier1_mb": 499.43999999999994,
+        "zoom_q": 0.9559412550066756
+      },
+      "errors": {
+        "calls_fraction": 0.046037803217959916,
+        "tier1_relative": 0.11516898926798035,
+        "zoom_q": 0.06646408756789335
+      },
+      "modeled": {
+        "calls_fraction": 0.9112271540469974,
+        "tier1_mb": 556.96,
+        "zoom_q": 0.8894771674387822
+      },
+      "passed": false,
+      "world": 1
+    },
+    {
+      "actual": {
+        "calls_fraction": 0.9967126890203812,
+        "tier1_mb": 377.288,
+        "zoom_q": 0.9879839786381842
+      },
+      "errors": {
+        "calls_fraction": 0.00589827703706014,
+        "tier1_relative": 0.2686329806407836,
+        "zoom_q": 0.004736074306885274
+      },
+      "modeled": {
+        "calls_fraction": 1.0026109660574414,
+        "tier1_mb": 478.64,
+        "zoom_q": 0.9927200529450695
+      },
+      "passed": false,
+      "world": 2
+    },
+    {
+      "actual": {
+        "calls_fraction": 0.9952153110047849,
+        "tier1_mb": 425.88,
+        "zoom_q": 0.9952153110047847
+      },
+      "errors": {
+        "calls_fraction": 0.002612755523950905,
+        "tier1_relative": 0.06490091105475718,
+        "zoom_q": 0.004236823843091431
+      },
+      "modeled": {
+        "calls_fraction": 0.992602555480834,
+        "tier1_mb": 398.24,
+        "zoom_q": 0.9909784871616932
+      },
+      "passed": true,
+      "world": 3
+    },
+    {
+      "actual": {
+        "calls_fraction": 0.9204470742932281,
+        "tier1_mb": 623.92,
+        "zoom_q": 0.9212283044058746
+      },
+      "errors": {
+        "calls_fraction": 0.20243140849688346,
+        "tier1_relative": 0.17399666623926155,
+        "zoom_q": 0.21176437323446484
+      },
+      "modeled": {
+        "calls_fraction": 0.7180156657963447,
+        "tier1_mb": 732.48,
+        "zoom_q": 0.7094639311714097
+      },
+      "passed": false,
+      "world": 4
+    }
+  ]
+}

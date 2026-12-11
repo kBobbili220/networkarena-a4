@@ -1,6 +1,6 @@
 # A4 operating strategy
 
-For R6, read [`../summaries/round6-submission.md`](../summaries/round6-submission.md)
+For R8, read [`../summaries/round8-submission.md`](../summaries/round8-submission.md)
 first: the live rules supersede the original schedule and expired legacy offers.
 Round 1 was practice; R2–R9 count, for 32 normalized world-round scores. Optimize measured
 utility and preserve service during failures; record evidence for the five-page
@@ -45,11 +45,12 @@ far-side transit. Policy calls are stateless and cannot use live switch state.
   and capacity without improving its company delivery quality. Trading retains
   priority on local and agreement routes. This assumes the verified rules keep
   those latency values; reassess if a rule change makes Tier-1 Trading viable.
-  Calls retain urgent service on real-capacity links. On the kit's scaled
-  4 Mb/s Tier-1 ports, two packet serializations plus the standard minimum
-  76.2 ms path already exceed their 80 ms deadline; those Calls use the bulk
-  queue instead. This decision reads the local port capacity (threshold 5 Mb/s),
-  rather than assuming the practice and live worlds use the same scale.
+  The retained v7 demotes Calls on Tier-1 ports below 5 Mb/s. R6/R7 live
+  readings show that some of these Calls do arrive on time: port capacity
+  alone does not establish the full path's latency. The opt-in
+  `tier1-calls-priority` feature removes this demotion at every capacity;
+  the R8 candidate has that feature plus `economic-bulk,r8-release`.
+  Use the R8 release decision to determine which exact binary to submit.
 - Exits minimize internal hops plus destination MED, preferring lower MED on a
   distance tie so a backup seller delivers through the buyer's nearer town.
   A `nearest` ablation ignores

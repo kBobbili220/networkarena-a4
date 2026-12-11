@@ -239,10 +239,10 @@ impl SwitchProgram for Reliable {
         }
         let guard_entries = guard::entries(&info, input.switch_id, &routes, &BTreeSet::new());
         let guard_ids = guard_entries.iter().map(|e| e.id.0).collect();
-        // Practice Tier-1 ports are scaled to 4 Mb/s: two 1000-byte
-        // serializations plus the 76.2 ms minimum path exceed Calls' 80 ms
-        // target. Priority cannot help there. Actual 40 Mb/s ports retain it.
-        let slow_tier1 = info.borders.iter().any(|b| {
+        // Legacy heuristic assumes both remote access links have their base
+        // latency. Real R6 W4 had on-time Tier-1 Calls even at 4 Mb/s, so
+        // evaluate retaining priority when remote hardware makes them viable.
+        let slow_tier1 = !cfg!(feature = "tier1-calls-priority") && info.borders.iter().any(|b| {
             b.switch == input.switch_id
                 && b.rel == wire::A4_TIER1
                 && input

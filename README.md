@@ -5,9 +5,10 @@ experiments in [`tools/a4`](tools/a4) and the operating guide in
 [`docs/a4-strategy.md`](docs/a4-strategy.md). Build and validation outputs are
 under `artifacts/a4`; `switch.wasm` is the selected submission when packaged.
 
-**Round 6:** see [`summaries/round6-submission.md`](summaries/round6-submission.md)
-for the current rules, missing peerings and manual cutoff actions. The selected
-release and its exact feature set are recorded in `artifacts/a4/r6/release.json`.
+**Round 8:** see [`summaries/round8-submission.md`](summaries/round8-submission.md)
+for the selected binary, calibration limits, agreement review and manual cutoff
+actions. Its manifest is `artifacts/a4/r8/release.json`; use the exact selected
+`artifacts/a4/r8/switch.wasm`, rather than assuming a new build is selected.
 The read-only website API is documented in [`Website-read-API.md`](Website-read-API.md);
 agents must not use login tokens or script the website's pages or forms.
 
@@ -34,6 +35,11 @@ The ordinary build includes the border filter. `--features economic-bulk` adds
 selective outgoing Tier-1 bulk admission; `short-paths` is an experimental policy,
 not an instruction to enable it. Experiment opponents and model settlements are
 offline fixtures and are never uploaded as the switch program or agreement files.
+
+The R8 candidate also enables `tier1-calls-priority,r8-release`. Run
+`python3 tools/a4/round8.py --help` for the offline evidence/test/package workflow.
+Failed real-round calibration prevents candidate promotion even when functional
+checks pass. The selected manifest records that decision.
 
 Your team runs one AS in each of four worlds. You write one program,
 `switch.wasm`: it runs on every switch of your AS (exit, queueing,

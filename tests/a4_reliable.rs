@@ -100,7 +100,8 @@ fn switch_info(info: wire::A4InfoW, ports: Vec<u16>, capacities: Vec<u64>) -> Sw
 fn packet(destination: u32, class: u8) -> Packet {
     let mut p = Packet::new(PacketId::new(1), Duration::ZERO, 1000);
     p.ip_dst = IpAddr(destination);
-    p.ip_proto = 17;
+    // Website replays encode real customer packets with protocol 0.
+    p.ip_proto = 0;
     p.ip_dscp = class;
     p
 }
@@ -141,7 +142,7 @@ fn only_tier1_trading_is_dropped_and_calls_queue_adapts_to_capacity() {
         );
         assert!(
             matches!(sw.process_pipeline(&mut packet(0x08080808,wire::A4_CALLS)),
-                         PipelineOutcome::Forward {port,queue} if port.raw()==1 && queue.raw()==if capacity==4_000_000 {1} else {0})
+                         PipelineOutcome::Forward {port,queue} if port.raw()==1 && queue.raw()==if capacity==4_000_000 && std::env::var("A4_TEST_CALLS_PRIORITY").as_deref()!=Ok("1") {1} else {0})
         );
     }
 }
@@ -151,7 +152,15 @@ fn a4_logs_boot_and_queue_loss_without_electing_a_logging_switch() {
     use competitive_net_sim::controller::{ControllerAction, PortDrops};
     let mut sw = switch(4_000_000);
     let boot = sw.controller.on_timer(Duration::ZERO);
-    assert!(boot.iter().any(|a|matches!(a,ControllerAction::LogWrite {bytes} if String::from_utf8_lossy(bytes).contains("BOOT build=a4-r6-filter-v1"))));
+    let build = std::env::var("A4_TEST_BUILD").unwrap_or_else(|_| {
+        if std::env::var("A4_TEST_CALLS_PRIORITY").as_deref() == Ok("1") {
+            "a4-r7-calls-v1".into()
+        } else {
+            "a4-r6-filter-v1".into()
+        }
+    });
+    let build = format!("BOOT build={build}");
+    assert!(boot.iter().any(|a|matches!(a,ControllerAction::LogWrite {bytes} if String::from_utf8_lossy(bytes).contains(&build))));
     assert!(
         !boot
             .iter()

@@ -1,0 +1,228 @@
+{
+  "checks": {
+    "gate_test_sha256": "39391fa3b3969fe2a748b957be33eb96fdbfd1710d4cae462f521047fd0a4426",
+    "native_candidate": true,
+    "native_default": true,
+    "program_sha256": {
+      "baseline": "a981db24a1ba6411ba8f965fafe1e12a13f832b415fc15b866a3734593e0a689",
+      "candidate": "b2435c5b2f60f65a041fb4ebad8ce7f6c0864d86bec4762f5fc70cb564efdc4f"
+    },
+    "release_gates": true,
+    "wasm_baseline": true,
+    "wasm_candidate": true
+  },
+  "promotion": {
+    "aggregate_deltas": {
+      "100": -0.11400218403605322,
+      "101": -0.02854485516945715,
+      "102": 0.0
+    },
+    "pairs": [
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "ecf1e604f67720142cd63703edcc05bcda7519cd59baa1278c1f0a67341b1c9a",
+        "scenario": "observed",
+        "seed": 100,
+        "utility_delta": 0.0,
+        "world": 1,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "82dc438e335617397d0ebad5f442fb6ea5da68a63f7dfa6067b299f21214def6",
+        "scenario": "observed",
+        "seed": 101,
+        "utility_delta": 0.0,
+        "world": 1,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "2054a7f0f38156d2a284d21dc8a30ba11258a6201580a05ac04f923e3fd922bd",
+        "scenario": "observed",
+        "seed": 102,
+        "utility_delta": 0.0,
+        "world": 1,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "ec45d8f2a1c04bc68959bf239ac52fc0d548a84ee01ca98d4e528fb31e7a940c",
+        "scenario": "observed",
+        "seed": 100,
+        "utility_delta": 0.0,
+        "world": 2,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "cfa7de5d0848ca013501ece5c756176dda2caeec831ef7cda4f27f47ee389043",
+        "scenario": "observed",
+        "seed": 101,
+        "utility_delta": 0.0,
+        "world": 2,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "2453fdb20df1e7c6f4309f740a0dac0ab16a77baa600e4384f7657163531b3cf",
+        "scenario": "observed",
+        "seed": 102,
+        "utility_delta": 0.0,
+        "world": 2,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "c131e37dc688df9f80c23c020c2b775ba8f3b6d0fe047c116e35fdaf5904a216",
+        "scenario": "observed",
+        "seed": 100,
+        "utility_delta": 0.0,
+        "world": 3,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "6d05223a09f7c7add1bba77d8573bc3df2c07f355e21fb079489f2c49fc87c13",
+        "scenario": "observed",
+        "seed": 101,
+        "utility_delta": 0.0,
+        "world": 3,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "f1de7509c678771dba128d7f531a031b82475e57a74681efb6cafef1d2cdacb7",
+        "scenario": "observed",
+        "seed": 102,
+        "utility_delta": 0.0,
+        "world": 3,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "d954a77236500447881391291334cb58db14c60392d0ce3ad4755e313f1a9daf",
+        "scenario": "observed",
+        "seed": 100,
+        "utility_delta": -0.11400218403605322,
+        "world": 4,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "00e2cc46b9953cacb84f262ef784f412aece14a4a4a5b6d9180c9511814eb64e",
+        "scenario": "observed",
+        "seed": 101,
+        "utility_delta": -0.02854485516945715,
+        "world": 4,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "37fb14e31b35b9982114ccb16b87f7599428255ac3e313405dceceee7029d934",
+        "scenario": "observed",
+        "seed": 102,
+        "utility_delta": 0.0,
+        "world": 4,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "d5a6719ed82ece0ce6d355dbcbe9e9940337fa201fa1efa5f23f29592d76e2a0",
+        "scenario": "crossing",
+        "seed": 100,
+        "utility_delta": 0.0,
+        "world": 1,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "15b3a076f58106cb013e7ca234b9ef954ae3cdf29a08dcfbb656b55773d361c7",
+        "scenario": "ixp",
+        "seed": 100,
+        "utility_delta": 0.0,
+        "world": 1,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "bac5b3391ee77dd1e6a5701472fa02156547656958f50f7bb2fddd3851f4bc78",
+        "scenario": "crossing",
+        "seed": 100,
+        "utility_delta": 0.019644800590867817,
+        "world": 2,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "20fa68316eacd3b0e78e12460c0bffc309a3d02c541008bdc1ac9c5f1becaf82",
+        "scenario": "ixp",
+        "seed": 100,
+        "utility_delta": 0.0,
+        "world": 2,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "a328adb8a2ef0e0ffad42dff2f3122897fa0830b8372ad0a4a503d4925e47f75",
+        "scenario": "crossing",
+        "seed": 100,
+        "utility_delta": 0.09875530751378392,
+        "world": 3,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "058cff7e2d08305681aa5d878a4fdf3da78757581bd3e95305b30b1832a30a72",
+        "scenario": "ixp",
+        "seed": 100,
+        "utility_delta": 0.0,
+        "world": 3,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "b4a1970ed8be7e43aa1de25ecf77eb10551b20d7c5608546be9ae2b05451839c",
+        "scenario": "crossing",
+        "seed": 100,
+        "utility_delta": -0.04732088957780434,
+        "world": 4,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "1a33d2e326971e8ee3745e76799e03be43b2e4860aae058f1c3f7fdcf07fbd2d",
+        "scenario": "ixp",
+        "seed": 100,
+        "utility_delta": 0.0,
+        "world": 4,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "422fae0de2b3dd20bc29c0b88cfb9f739df6d072e27542b0aaa946f37a480a86",
+        "scenario": "dump",
+        "seed": 100,
+        "utility_delta": 0.0,
+        "world": 2,
+        "zoom_q_delta": 0.0
+      },
+      {
+        "calls_fraction_delta": 0.0,
+        "conditions_sha256": "edc4d59e0843b79b1e09189a269c1b2710c6b008f9f6fdc137f7cd6d373065e0",
+        "scenario": "throttle",
+        "seed": 100,
+        "utility_delta": 0.0,
+        "world": 4,
+        "zoom_q_delta": 0.0
+      }
+    ],
+    "promote": false,
+    "reasons": [
+      "R7 baseline calibration failed; simulation deltas are not a live utility forecast.",
+      "Aggregate gain gate failed: require median >= $10 and every seed >= $0."
+    ]
+  },
+  "runs": 44,
+  "valid_runs": 44
+}

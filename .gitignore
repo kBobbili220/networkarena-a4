@@ -109,3 +109,16 @@ Desktop.ini
 !/artifacts/a4/r6/report.md
 !/artifacts/a4/r6/release.json
 !/artifacts/a4/r6/validation-summary.json
+
+!/artifacts/a4/r7/
+/artifacts/a4/r7/*
+!/artifacts/a4/r7/release.json
+!/artifacts/a4/r7/report.md
+
+# R8 private exports, WASM binaries and run traces remain local.
+!/artifacts/a4/r8/
+/artifacts/a4/r8/*
+!/artifacts/a4/r8/release.json
+!/artifacts/a4/r8/report.md
+!/artifacts/a4/r8/validation-summary.json
+!/artifacts/a4/r8/calibration.json

@@ -2,7 +2,13 @@
 use std::collections::{BTreeMap, BTreeSet};
 use switch_program_sdk::*;
 
-pub const BUILD: &str = "a4-r6-filter-v1";
+pub const BUILD: &str = if cfg!(feature = "r8-release") {
+    "a4-r8-calls-v1"
+} else if cfg!(feature = "tier1-calls-priority") {
+    "a4-r7-calls-v1"
+} else {
+    "a4-r6-filter-v1"
+};
 const SECOND: u64 = 1_000_000_000;
 
 pub struct Diagnostics {
@@ -64,8 +70,8 @@ impl Diagnostics {
         capacities: &[u64],
         routes: &[(u64, u32, u8, u16)],
     ) -> Vec<Action> {
-        let mut out=self.emit(0,format!("BOOT build={} policy=usual buffer_bytes_per_port={} own_prefixes={} fib_prefixes={} trading_via_tier1=drop",
-            BUILD,info.queue_bytes,info.own.len(),routes.len()));
+        let mut out=self.emit(0,format!("BOOT build={} policy=usual buffer_bytes_per_port={} own_prefixes={} fib_prefixes={} trading_via_tier1=drop economic_bulk={} tier1_calls_priority={}",
+            BUILD,info.queue_bytes,info.own.len(),routes.len(),cfg!(feature="economic-bulk"),cfg!(feature="tier1-calls-priority")));
         let regular: BTreeSet<_> = info
             .routes
             .iter()
@@ -99,7 +105,7 @@ impl Diagnostics {
                         b.peer_as,
                         bps,
                         if b.rel == wire::A4_TIER1 {
-                            if bps > 0 && bps < 5_000_000 {
+                            if !cfg!(feature="tier1-calls-priority") && bps > 0 && bps < 5_000_000 {
                                 " calls_queue=bulk_scaled_link"
                             } else {
                                 " calls_queue=priority"

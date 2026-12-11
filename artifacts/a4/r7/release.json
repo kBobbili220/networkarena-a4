@@ -1,0 +1,101 @@
+{
+  "round": 7,
+  "selected": "v7 retained",
+  "sha256": "a981db24a1ba6411ba8f965fafe1e12a13f832b415fc15b866a3734593e0a689",
+  "bytes": 267667,
+  "source_release": "artifacts/a4/r6/release.json",
+  "candidate": {
+    "path": "artifacts/a4/r7/candidate.wasm",
+    "features": [
+      "economic-bulk",
+      "tier1-calls-priority"
+    ],
+    "sha256": "7cefa895bfa7c834657beaa58f9d899443710341e5db88438932a01da72db2ae",
+    "unit_tests_passed": 13,
+    "compiled_wasm_tests_passed": 7,
+    "promoted": false
+  },
+  "hardware": {
+    "1": [],
+    "2": [
+      "second_cable installed"
+    ],
+    "3": [
+      "second_cable installed"
+    ],
+    "4": [
+      "second_cable installed",
+      "repair_crew scheduled from R7"
+    ]
+  },
+  "actual_r6_replay_checks": [
+    {
+      "world": 2,
+      "bytes": 3949619,
+      "sha256": "a9d626bfbcbe2ae31b52209d30755764eb3b2658ca70f4acea77bba9ad3309dd",
+      "audit": {
+        "as_id": 7,
+        "false_link_declarations": 0,
+        "link_declarations": [],
+        "note": "Declaration delay is link detection, not delivery recovery. Persistent revisits require at least three visits to the same own switch outside the 500 ms transition window; a single partner U-turn is reported separately.",
+        "packets_revisiting_own_switch": 0,
+        "packets_with_persistent_revisits": 0,
+        "route_mutations": 0,
+        "ttl_drops_at_own_switches": 0
+      }
+    },
+    {
+      "world": 4,
+      "bytes": 3904764,
+      "sha256": "d9eecb84038590367002521bbe049c6366f1eae27719b116de15ef3984cacb83",
+      "audit": {
+        "as_id": 7,
+        "false_link_declarations": 0,
+        "link_declarations": [
+          {
+            "at_ms": 5151.543008,
+            "correct": true,
+            "port": 1,
+            "since_link_event_ms": 151.543008,
+            "switch": 71,
+            "up": false
+          },
+          {
+            "at_ms": 5151.5512,
+            "correct": true,
+            "port": 1,
+            "since_link_event_ms": 151.5512,
+            "switch": 72,
+            "up": false
+          },
+          {
+            "at_ms": 7762.440432,
+            "correct": true,
+            "port": 1,
+            "since_link_event_ms": 62.440432,
+            "switch": 71,
+            "up": true
+          },
+          {
+            "at_ms": 7762.442992,
+            "correct": true,
+            "port": 1,
+            "since_link_event_ms": 62.442992,
+            "switch": 72,
+            "up": true
+          }
+        ],
+        "note": "Declaration delay is link detection, not delivery recovery. Persistent revisits require at least three visits to the same own switch outside the 500 ms transition window; a single partner U-turn is reported separately.",
+        "packets_revisiting_own_switch": 0,
+        "packets_with_persistent_revisits": 0,
+        "route_mutations": 144,
+        "ttl_drops_at_own_switches": 0
+      }
+    }
+  ],
+  "missing_replays": [
+    1,
+    3
+  ],
+  "promotion_blocker": "W1/W3 replay exports are empty; four-world representative calibration and paired economic tests have not passed. Candidate must not replace the accepted v7 solely on unit tests."
+}
